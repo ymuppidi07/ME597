@@ -1,0 +1,286 @@
+[0.000000] (-) TimerEvent: {}
+[0.000340] (-) JobUnselected: {'identifier': 'task_1'}
+[0.000373] (-) JobUnselected: {'identifier': 'task_2'}
+[0.000524] (task_2_interfaces) JobQueued: {'identifier': 'task_2_interfaces', 'dependencies': OrderedDict()}
+[0.000564] (task_2_interfaces) JobStarted: {'identifier': 'task_2_interfaces'}
+[0.008046] (task_2_interfaces) JobProgress: {'identifier': 'task_2_interfaces', 'progress': 'cmake'}
+[0.008283] (task_2_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/me597/lab1_ws/41/task_2_interfaces', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/me597/lab1_ws/41/install/task_2_interfaces'], 'cwd': '/home/me597/lab1_ws/41/build/task_2_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'me597'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/me597'), ('OLDPWD', '/home/me597/lab1_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1776'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'me597'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'me597'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/me597:@/tmp/.ICE-unix/1748,unix/me597:/tmp/.ICE-unix/1748'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/c3a65a04_cdec_4a27_bf5e_2e130e0d958d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.JOKRU3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.115'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '41'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/me597/lab1_ws/41/build/task_2_interfaces'), ('TURTLEBOT3_MODEL', 'waffle'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099638] (-) TimerEvent: {}
+[0.115015] (task_2_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.200108] (-) TimerEvent: {}
+[0.234029] (task_2_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.244275] (task_2_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.300214] (-) TimerEvent: {}
+[0.303709] (task_2_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.309601] (task_2_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.309767] (task_2_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.310274] (task_2_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.312764] (task_2_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.383091] (task_2_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.388961] (task_2_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.389205] (task_2_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.389282] (task_2_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.390421] (task_2_interfaces) StdoutLine: {'line': b'-- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[0.400352] (-) TimerEvent: {}
+[0.499979] (task_2_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.500430] (-) TimerEvent: {}
+[0.572081] (task_2_interfaces) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.600602] (-) TimerEvent: {}
+[0.625824] (task_2_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.631708] (task_2_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.639347] (task_2_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.651559] (task_2_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.671286] (task_2_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.700827] (-) TimerEvent: {}
+[0.712665] (task_2_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.800970] (-) TimerEvent: {}
+[0.901341] (-) TimerEvent: {}
+[0.946138] (task_2_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[1.001674] (-) TimerEvent: {}
+[1.102000] (-) TimerEvent: {}
+[1.202493] (-) TimerEvent: {}
+[1.262997] (task_2_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.302649] (-) TimerEvent: {}
+[1.391571] (task_2_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.402797] (-) TimerEvent: {}
+[1.411753] (task_2_interfaces) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[1.412671] (task_2_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[1.433320] (task_2_interfaces) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[1.433659] (task_2_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.433782] (task_2_interfaces) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[1.433825] (task_2_interfaces) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[1.452967] (task_2_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[1.502916] (-) TimerEvent: {}
+[1.506221] (task_2_interfaces) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.520970] (task_2_interfaces) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.521875] (task_2_interfaces) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.525246] (task_2_interfaces) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.562148] (task_2_interfaces) StdoutLine: {'line': b'-- Generating done\n'}
+[1.564414] (task_2_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/me597/lab1_ws/41/build/task_2_interfaces\n'}
+[1.571625] (task_2_interfaces) CommandEnded: {'returncode': 0}
+[1.573102] (task_2_interfaces) JobProgress: {'identifier': 'task_2_interfaces', 'progress': 'build'}
+[1.573186] (task_2_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/me597/lab1_ws/41/build/task_2_interfaces', '--', '-j8', '-l8'], 'cwd': '/home/me597/lab1_ws/41/build/task_2_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'me597'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/me597'), ('OLDPWD', '/home/me597/lab1_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1776'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'me597'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'me597'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/me597:@/tmp/.ICE-unix/1748,unix/me597:/tmp/.ICE-unix/1748'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/c3a65a04_cdec_4a27_bf5e_2e130e0d958d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.JOKRU3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.115'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '41'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/me597/lab1_ws/41/build/task_2_interfaces'), ('TURTLEBOT3_MODEL', 'waffle'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.603054] (-) TimerEvent: {}
+[1.611213] (task_2_interfaces) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[1.622681] (task_2_interfaces) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[1.627090] (task_2_interfaces) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_symlink_task_2_interfaces\n'}
+[1.703186] (-) TimerEvent: {}
+[1.804516] (-) TimerEvent: {}
+[1.853955] (task_2_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[1.854702] (task_2_interfaces) StdoutLine: {'line': b'creating task_2_interfaces.egg-info\n'}
+[1.854903] (task_2_interfaces) StdoutLine: {'line': b'writing task_2_interfaces.egg-info/PKG-INFO\n'}
+[1.855088] (task_2_interfaces) StdoutLine: {'line': b'writing dependency_links to task_2_interfaces.egg-info/dependency_links.txt\n'}
+[1.855211] (task_2_interfaces) StdoutLine: {'line': b'writing top-level names to task_2_interfaces.egg-info/top_level.txt\n'}
+[1.855319] (task_2_interfaces) StdoutLine: {'line': b"writing manifest file 'task_2_interfaces.egg-info/SOURCES.txt'\n"}
+[1.856869] (task_2_interfaces) StdoutLine: {'line': b"reading manifest file 'task_2_interfaces.egg-info/SOURCES.txt'\n"}
+[1.857283] (task_2_interfaces) StdoutLine: {'line': b"writing manifest file 'task_2_interfaces.egg-info/SOURCES.txt'\n"}
+[1.863567] (task_2_interfaces) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding C object CMakeFiles/task_2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/task_2_interfaces/msg/detail/joint_data__functions.c.o\x1b[0m\n'}
+[1.864460] (task_2_interfaces) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/task_2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/task_2_interfaces/srv/detail/joint_state__functions.c.o\x1b[0m\n'}
+[1.865164] (task_2_interfaces) StdoutLine: {'line': b'[ 10%] Built target task_2_interfaces__cpp\n'}
+[1.874618] (task_2_interfaces) StdoutLine: {'line': b'[ 12%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[1.874811] (task_2_interfaces) StdoutLine: {'line': b'[ 15%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[1.876083] (task_2_interfaces) StdoutLine: {'line': b'[ 17%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[1.876654] (task_2_interfaces) StdoutLine: {'line': b'[ 17%] Built target ament_cmake_python_build_task_2_interfaces_egg\n'}
+[1.904626] (-) TimerEvent: {}
+[1.937055] (task_2_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking C shared library libtask_2_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[1.977309] (task_2_interfaces) StdoutLine: {'line': b'[ 20%] Built target task_2_interfaces__rosidl_generator_c\n'}
+[1.987763] (task_2_interfaces) StdoutLine: {'line': b'[ 23%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[1.989278] (task_2_interfaces) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[1.990009] (task_2_interfaces) StdoutLine: {'line': b'[ 28%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[2.004749] (-) TimerEvent: {}
+[2.041668] (task_2_interfaces) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/task_2_interfaces/srv/joint_state__type_support.cpp.o\x1b[0m\n'}
+[2.044855] (task_2_interfaces) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/task_2_interfaces/msg/joint_data__type_support.cpp.o\x1b[0m\n'}
+[2.050351] (task_2_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/task_2_interfaces/msg/detail/joint_data__type_support.cpp.o\x1b[0m\n'}
+[2.050876] (task_2_interfaces) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/task_2_interfaces/srv/detail/joint_state__type_support.cpp.o\x1b[0m\n'}
+[2.088056] (task_2_interfaces) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/task_2_interfaces/msg/detail/dds_fastrtps/joint_data__type_support.cpp.o\x1b[0m\n'}
+[2.104887] (-) TimerEvent: {}
+[2.152777] (task_2_interfaces) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/task_2_interfaces/msg/joint_data__type_support.cpp.o\x1b[0m\n'}
+[2.186330] (task_2_interfaces) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/task_2_interfaces/srv/joint_state__type_support.cpp.o\x1b[0m\n'}
+[2.194810] (task_2_interfaces) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding C object CMakeFiles/task_2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/task_2_interfaces/msg/detail/joint_data__type_support.c.o\x1b[0m\n'}
+[2.205152] (-) TimerEvent: {}
+[2.216659] (task_2_interfaces) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/task_2_interfaces/msg/detail/joint_data__type_support_c.cpp.o\x1b[0m\n'}
+[2.236616] (task_2_interfaces) StdoutLine: {'line': b'[ 53%] \x1b[32m\x1b[1mLinking CXX shared library libtask_2_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[2.248935] (task_2_interfaces) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding C object CMakeFiles/task_2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/task_2_interfaces/srv/detail/joint_state__type_support.c.o\x1b[0m\n'}
+[2.282822] (task_2_interfaces) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking C shared library libtask_2_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[2.302878] (task_2_interfaces) StdoutLine: {'line': b'[ 58%] Built target task_2_interfaces__rosidl_typesupport_c\n'}
+[2.305281] (-) TimerEvent: {}
+[2.312573] (task_2_interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/task_2_interfaces/srv/detail/joint_state__type_support_c.cpp.o\x1b[0m\n'}
+[2.323420] (task_2_interfaces) StdoutLine: {'line': b'[ 61%] Built target task_2_interfaces__rosidl_typesupport_introspection_c\n'}
+[2.330354] (task_2_interfaces) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/task_2_interfaces/srv/detail/dds_fastrtps/joint_state__type_support.cpp.o\x1b[0m\n'}
+[2.405533] (-) TimerEvent: {}
+[2.436094] (task_2_interfaces) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX shared library libtask_2_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[2.473717] (task_2_interfaces) StdoutLine: {'line': b'[ 66%] Built target task_2_interfaces__rosidl_typesupport_cpp\n'}
+[2.505694] (-) TimerEvent: {}
+[2.606103] (-) TimerEvent: {}
+[2.637152] (task_2_interfaces) StdoutLine: {'line': b'[ 69%] \x1b[32m\x1b[1mLinking CXX shared library libtask_2_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[2.705545] (task_2_interfaces) StdoutLine: {'line': b'[ 69%] Built target task_2_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[2.706208] (-) TimerEvent: {}
+[2.806509] (-) TimerEvent: {}
+[2.811606] (task_2_interfaces) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX shared library libtask_2_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[2.865944] (task_2_interfaces) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX shared library libtask_2_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[2.873477] (task_2_interfaces) StdoutLine: {'line': b'[ 74%] Built target task_2_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[2.906682] (-) TimerEvent: {}
+[2.930802] (task_2_interfaces) StdoutLine: {'line': b'[ 74%] Built target task_2_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[2.961493] (task_2_interfaces) StdoutLine: {'line': b'[ 74%] Built target task_2_interfaces\n'}
+[2.980572] (task_2_interfaces) StdoutLine: {'line': b'[ 76%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[3.006840] (-) TimerEvent: {}
+[3.110397] (-) TimerEvent: {}
+[3.210814] (-) TimerEvent: {}
+[3.303870] (task_2_interfaces) StdoutLine: {'line': b'[ 76%] Built target task_2_interfaces__py\n'}
+[3.310951] (-) TimerEvent: {}
+[3.321265] (task_2_interfaces) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding C object CMakeFiles/task_2_interfaces__rosidl_generator_py.dir/rosidl_generator_py/task_2_interfaces/msg/_joint_data_s.c.o\x1b[0m\n'}
+[3.321781] (task_2_interfaces) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/task_2_interfaces__rosidl_generator_py.dir/rosidl_generator_py/task_2_interfaces/srv/_joint_state_s.c.o\x1b[0m\n'}
+[3.411055] (-) TimerEvent: {}
+[3.475513] (task_2_interfaces) StdoutLine: {'line': b'[ 84%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/task_2_interfaces/libtask_2_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[3.511172] (-) TimerEvent: {}
+[3.515353] (task_2_interfaces) StdoutLine: {'line': b'[ 84%] Built target task_2_interfaces__rosidl_generator_py\n'}
+[3.532900] (task_2_interfaces) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/task_2_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/task_2_interfaces/_task_2_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[3.547939] (task_2_interfaces) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/task_2_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/task_2_interfaces/_task_2_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[3.549000] (task_2_interfaces) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object CMakeFiles/task_2_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/task_2_interfaces/_task_2_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[3.611399] (-) TimerEvent: {}
+[3.620897] (task_2_interfaces) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/task_2_interfaces/task_2_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[3.623904] (task_2_interfaces) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/task_2_interfaces/task_2_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[3.634804] (task_2_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/task_2_interfaces/task_2_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[3.653806] (task_2_interfaces) StdoutLine: {'line': b'[100%] Built target task_2_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[3.654909] (task_2_interfaces) StdoutLine: {'line': b'[100%] Built target task_2_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[3.670526] (task_2_interfaces) StdoutLine: {'line': b'[100%] Built target task_2_interfaces__rosidl_typesupport_c__pyext\n'}
+[3.679795] (task_2_interfaces) CommandEnded: {'returncode': 0}
+[3.711503] (-) TimerEvent: {}
+[3.811840] (-) TimerEvent: {}
+[3.829316] (task_2_interfaces) JobProgress: {'identifier': 'task_2_interfaces', 'progress': 'install'}
+[3.837291] (task_2_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/me597/lab1_ws/41/build/task_2_interfaces'], 'cwd': '/home/me597/lab1_ws/41/build/task_2_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'me597'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/me597'), ('OLDPWD', '/home/me597/lab1_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1776'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'me597'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'me597'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/me597:@/tmp/.ICE-unix/1748,unix/me597:/tmp/.ICE-unix/1748'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/c3a65a04_cdec_4a27_bf5e_2e130e0d958d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.JOKRU3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.115'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '41'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/me597/lab1_ws/41/build/task_2_interfaces'), ('TURTLEBOT3_MODEL', 'waffle'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[3.843444] (task_2_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[3.843760] (task_2_interfaces) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[3.843974] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/ament_index/resource_index/rosidl_interfaces/task_2_interfaces\n'}
+[3.851895] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__functions.h\n'}
+[3.858382] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__struct.h\n'}
+[3.864793] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__type_support.h\n'}
+[3.871127] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/joint_data.h\n'}
+[3.877283] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[3.883507] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__functions.h\n'}
+[3.894908] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__struct.h\n'}
+[3.904352] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__type_support.h\n'}
+[3.910815] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/joint_state.h\n'}
+[3.911943] (-) TimerEvent: {}
+[3.917424] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/environment/library_path.sh\n'}
+[3.923642] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/environment/library_path.dsv\n'}
+[3.931379] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__rosidl_typesupport_fastrtps_c.h\n'}
+[3.937297] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[3.943411] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__rosidl_typesupport_fastrtps_c.h\n'}
+[3.950052] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__builder.hpp\n'}
+[3.955976] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__struct.hpp\n'}
+[3.961883] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__traits.hpp\n'}
+[3.968678] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/joint_data.hpp\n'}
+[3.975634] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__builder.hpp\n'}
+[3.981508] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__struct.hpp\n'}
+[3.987332] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__traits.hpp\n'}
+[3.993795] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/joint_state.hpp\n'}
+[4.000583] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[4.007132] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[4.012032] (-) TimerEvent: {}
+[4.016210] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[4.022790] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__rosidl_typesupport_introspection_c.h\n'}
+[4.038121] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[4.044356] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__rosidl_typesupport_introspection_c.h\n'}
+[4.051053] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__rosidl_typesupport_introspection_cpp.hpp\n'}
+[4.057920] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__rosidl_typesupport_introspection_cpp.hpp\n'}
+[4.064690] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/environment/pythonpath.sh\n'}
+[4.071713] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/environment/pythonpath.dsv\n'}
+[4.078720] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[4.085870] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[4.092320] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[4.099817] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[4.107114] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/__init__.py\n'}
+[4.112258] (-) TimerEvent: {}
+[4.113958] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/_task_2_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[4.121050] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/_task_2_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[4.128030] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/_task_2_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[4.136241] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/libtask_2_interfaces__rosidl_generator_py.so\n'}
+[4.143053] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/msg/__init__.py\n'}
+[4.150235] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/msg/_joint_data.py\n'}
+[4.158493] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/msg/_joint_data_s.c\n'}
+[4.163396] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/srv/__init__.py\n'}
+[4.169697] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/srv/_joint_state.py\n'}
+[4.176915] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/srv/_joint_state_s.c\n'}
+[4.183622] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/task_2_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.189888] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/task_2_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.196392] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/task_2_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.202887] (task_2_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/task_2_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.203096] (task_2_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/task_2_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.203281] (task_2_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/task_2_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.203436] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/msg/JointData.idl\n'}
+[4.210178] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/srv/JointState.idl\n'}
+[4.212336] (-) TimerEvent: {}
+[4.216868] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/msg/JointData.msg\n'}
+[4.225187] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/srv/JointState.srv\n'}
+[4.230055] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/srv/JointState_Request.msg\n'}
+[4.238951] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/srv/JointState_Response.msg\n'}
+[4.246589] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/ament_index/resource_index/package_run_dependencies/task_2_interfaces\n'}
+[4.252890] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/ament_index/resource_index/parent_prefix_path/task_2_interfaces\n'}
+[4.259100] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/environment/ament_prefix_path.sh\n'}
+[4.268520] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/environment/ament_prefix_path.dsv\n'}
+[4.275084] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/environment/path.sh\n'}
+[4.282029] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/environment/path.dsv\n'}
+[4.288877] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/local_setup.bash\n'}
+[4.295025] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/local_setup.sh\n'}
+[4.301617] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/local_setup.zsh\n'}
+[4.308406] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/local_setup.dsv\n'}
+[4.312483] (-) TimerEvent: {}
+[4.314907] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/package.dsv\n'}
+[4.321464] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/ament_index/resource_index/packages/task_2_interfaces\n'}
+[4.328053] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[4.334398] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[4.341045] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[4.347615] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[4.354687] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[4.361579] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[4.371822] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[4.378692] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfacesConfig.cmake\n'}
+[4.385314] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfacesConfig-version.cmake\n'}
+[4.391602] (task_2_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/package.xml\n'}
+[4.398851] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_generator_c.so\n'}
+[4.399336] (task_2_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_generator_c.so" to ""\n'}
+[4.399394] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[4.399857] (task_2_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[4.399995] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[4.400242] (task_2_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[4.400399] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[4.400765] (task_2_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[4.400899] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_c.so\n'}
+[4.401212] (task_2_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[4.401378] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[4.401676] (task_2_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[4.401831] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_cpp.so\n'}
+[4.402109] (task_2_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[4.412666] (-) TimerEvent: {}
+[4.438406] (task_2_interfaces) StdoutLine: {'line': b"Listing '/home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces'...\n"}
+[4.438591] (task_2_interfaces) StdoutLine: {'line': b"Compiling '/home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/__init__.py'...\n"}
+[4.438640] (task_2_interfaces) StdoutLine: {'line': b"Listing '/home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/msg'...\n"}
+[4.438707] (task_2_interfaces) StdoutLine: {'line': b"Compiling '/home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/msg/__init__.py'...\n"}
+[4.438798] (task_2_interfaces) StdoutLine: {'line': b"Compiling '/home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/msg/_joint_data.py'...\n"}
+[4.438844] (task_2_interfaces) StdoutLine: {'line': b"Listing '/home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/srv'...\n"}
+[4.438890] (task_2_interfaces) StdoutLine: {'line': b"Compiling '/home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/srv/__init__.py'...\n"}
+[4.438927] (task_2_interfaces) StdoutLine: {'line': b"Compiling '/home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/srv/_joint_state.py'...\n"}
+[4.441341] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_generator_py.so\n'}
+[4.441767] (task_2_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_generator_py.so" to ""\n'}
+[4.441984] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/export_task_2_interfaces__rosidl_generator_cExport.cmake\n'}
+[4.442090] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/export_task_2_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[4.442140] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/export_task_2_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[4.442274] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/export_task_2_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[4.442374] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/export_task_2_interfaces__rosidl_generator_cppExport.cmake\n'}
+[4.442488] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/export_task_2_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[4.442900] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/export_task_2_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[4.443080] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[4.443181] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[4.443305] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[4.443470] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[4.443699] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[4.443859] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[4.443993] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[4.444117] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[4.444166] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/export_task_2_interfaces__rosidl_generator_pyExport.cmake\n'}
+[4.444220] (task_2_interfaces) StdoutLine: {'line': b'-- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/export_task_2_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[4.447188] (task_2_interfaces) CommandEnded: {'returncode': 0}
+[4.512773] (-) TimerEvent: {}
+[4.573961] (task_2_interfaces) JobEnded: {'identifier': 'task_2_interfaces', 'rc': 0}
+[4.574708] (-) EventReactorShutdown: {}

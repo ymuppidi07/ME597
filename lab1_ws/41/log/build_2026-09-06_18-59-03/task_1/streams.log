@@ -1,0 +1,29 @@
+[0.411s] Invoking command in '/home/me597/lab1_ws/41/build/task_1': PYTHONPATH=/home/me597/lab1_ws/41/build/task_1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/lab1_ws/41/install/task_1/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/me597/lab1_ws/41/build/task_1/build --no-deps symlink_data
+[0.561s] running develop
+[0.562s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.
+[0.563s]   warnings.warn(
+[0.650s] running egg_info
+[0.651s] creating task_1.egg-info
+[0.651s] writing task_1.egg-info/PKG-INFO
+[0.651s] writing dependency_links to task_1.egg-info/dependency_links.txt
+[0.651s] writing entry points to task_1.egg-info/entry_points.txt
+[0.651s] writing requirements to task_1.egg-info/requires.txt
+[0.651s] writing top-level names to task_1.egg-info/top_level.txt
+[0.651s] writing manifest file 'task_1.egg-info/SOURCES.txt'
+[0.652s] reading manifest file 'task_1.egg-info/SOURCES.txt'
+[0.652s] writing manifest file 'task_1.egg-info/SOURCES.txt'
+[0.653s] running build_ext
+[0.653s] Creating /home/me597/lab1_ws/41/install/task_1/lib/python3.10/site-packages/task-1.egg-link (link to .)
+[0.654s] Installing listener script to /home/me597/lab1_ws/41/install/task_1/lib/task_1
+[0.654s] Installing talker script to /home/me597/lab1_ws/41/install/task_1/lib/task_1
+[0.654s] 
+[0.654s] Installed /home/me597/lab1_ws/41/build/task_1
+[0.654s] running symlink_data
+[0.654s] creating /home/me597/lab1_ws/41/install/task_1/share/ament_index
+[0.654s] creating /home/me597/lab1_ws/41/install/task_1/share/ament_index/resource_index
+[0.655s] creating /home/me597/lab1_ws/41/install/task_1/share/ament_index/resource_index/packages
+[0.655s] symbolically linking /home/me597/lab1_ws/41/build/task_1/resource/task_1 -> /home/me597/lab1_ws/41/install/task_1/share/ament_index/resource_index/packages
+[0.655s] symbolically linking /home/me597/lab1_ws/41/build/task_1/package.xml -> /home/me597/lab1_ws/41/install/task_1/share/task_1
+[0.655s] creating /home/me597/lab1_ws/41/install/task_1/share/task_1/launch
+[0.655s] symbolically linking /home/me597/lab1_ws/41/build/task_1/launch/pub_sub_launch.py -> /home/me597/lab1_ws/41/install/task_1/share/task_1/launch
+[0.670s] Invoked command in '/home/me597/lab1_ws/41/build/task_1' returned '0': PYTHONPATH=/home/me597/lab1_ws/41/build/task_1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/lab1_ws/41/install/task_1/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/me597/lab1_ws/41/build/task_1/build --no-deps symlink_data

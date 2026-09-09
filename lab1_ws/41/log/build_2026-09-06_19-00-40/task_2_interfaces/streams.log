@@ -1,0 +1,231 @@
+[0.010s] Invoking command in '/home/me597/lab1_ws/41/build/task_2_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/me597/lab1_ws/41/task_2_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/me597/lab1_ws/41/install/task_2_interfaces
+[0.115s] -- The C compiler identification is GNU 11.4.0
+[0.234s] -- The CXX compiler identification is GNU 11.4.0
+[0.244s] -- Detecting C compiler ABI info
+[0.303s] -- Detecting C compiler ABI info - done
+[0.309s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.309s] -- Detecting C compile features
+[0.310s] -- Detecting C compile features - done
+[0.312s] -- Detecting CXX compiler ABI info
+[0.383s] -- Detecting CXX compiler ABI info - done
+[0.389s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.389s] -- Detecting CXX compile features
+[0.389s] -- Detecting CXX compile features - done
+[0.390s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.500s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.572s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.625s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.631s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.639s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.651s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.671s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.712s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.946s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.263s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.391s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.411s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.412s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.433s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.433s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.433s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.433s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.453s] -- Found PythonExtra: .so  
+[1.506s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.521s] -- Added test 'lint_cmake' to check CMake code style
+[1.521s] -- Added test 'xmllint' to check XML markup files
+[1.525s] -- Configuring done
+[1.562s] -- Generating done
+[1.564s] -- Build files have been written to: /home/me597/lab1_ws/41/build/task_2_interfaces
+[1.571s] Invoked command in '/home/me597/lab1_ws/41/build/task_2_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/me597/lab1_ws/41/task_2_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/me597/lab1_ws/41/install/task_2_interfaces
+[1.576s] Invoking command in '/home/me597/lab1_ws/41/build/task_2_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/me597/lab1_ws/41/build/task_2_interfaces -- -j8 -l8
+[1.611s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.622s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.627s] [  5%] Built target ament_cmake_python_symlink_task_2_interfaces
+[1.854s] running egg_info
+[1.854s] creating task_2_interfaces.egg-info
+[1.854s] writing task_2_interfaces.egg-info/PKG-INFO
+[1.855s] writing dependency_links to task_2_interfaces.egg-info/dependency_links.txt
+[1.855s] writing top-level names to task_2_interfaces.egg-info/top_level.txt
+[1.855s] writing manifest file 'task_2_interfaces.egg-info/SOURCES.txt'
+[1.856s] reading manifest file 'task_2_interfaces.egg-info/SOURCES.txt'
+[1.857s] writing manifest file 'task_2_interfaces.egg-info/SOURCES.txt'
+[1.863s] [  7%] [32mBuilding C object CMakeFiles/task_2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/task_2_interfaces/msg/detail/joint_data__functions.c.o[0m
+[1.864s] [ 10%] [32mBuilding C object CMakeFiles/task_2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/task_2_interfaces/srv/detail/joint_state__functions.c.o[0m
+[1.865s] [ 10%] Built target task_2_interfaces__cpp
+[1.874s] [ 12%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.874s] [ 15%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.876s] [ 17%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.876s] [ 17%] Built target ament_cmake_python_build_task_2_interfaces_egg
+[1.937s] [ 20%] [32m[1mLinking C shared library libtask_2_interfaces__rosidl_generator_c.so[0m
+[1.977s] [ 20%] Built target task_2_interfaces__rosidl_generator_c
+[1.987s] [ 23%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.989s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.990s] [ 28%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[2.041s] [ 30%] [32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/task_2_interfaces/srv/joint_state__type_support.cpp.o[0m
+[2.044s] [ 33%] [32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/task_2_interfaces/msg/joint_data__type_support.cpp.o[0m
+[2.050s] [ 35%] [32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/task_2_interfaces/msg/detail/joint_data__type_support.cpp.o[0m
+[2.051s] [ 38%] [32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/task_2_interfaces/srv/detail/joint_state__type_support.cpp.o[0m
+[2.088s] [ 41%] [32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/task_2_interfaces/msg/detail/dds_fastrtps/joint_data__type_support.cpp.o[0m
+[2.152s] [ 43%] [32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/task_2_interfaces/msg/joint_data__type_support.cpp.o[0m
+[2.186s] [ 46%] [32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/task_2_interfaces/srv/joint_state__type_support.cpp.o[0m
+[2.199s] [ 48%] [32mBuilding C object CMakeFiles/task_2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/task_2_interfaces/msg/detail/joint_data__type_support.c.o[0m
+[2.216s] [ 51%] [32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/task_2_interfaces/msg/detail/joint_data__type_support_c.cpp.o[0m
+[2.236s] [ 53%] [32m[1mLinking CXX shared library libtask_2_interfaces__rosidl_typesupport_c.so[0m
+[2.249s] [ 56%] [32mBuilding C object CMakeFiles/task_2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/task_2_interfaces/srv/detail/joint_state__type_support.c.o[0m
+[2.282s] [ 58%] [32m[1mLinking C shared library libtask_2_interfaces__rosidl_typesupport_introspection_c.so[0m
+[2.302s] [ 58%] Built target task_2_interfaces__rosidl_typesupport_c
+[2.312s] [ 61%] [32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/task_2_interfaces/srv/detail/joint_state__type_support_c.cpp.o[0m
+[2.323s] [ 61%] Built target task_2_interfaces__rosidl_typesupport_introspection_c
+[2.330s] [ 64%] [32mBuilding CXX object CMakeFiles/task_2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/task_2_interfaces/srv/detail/dds_fastrtps/joint_state__type_support.cpp.o[0m
+[2.436s] [ 66%] [32m[1mLinking CXX shared library libtask_2_interfaces__rosidl_typesupport_cpp.so[0m
+[2.473s] [ 66%] Built target task_2_interfaces__rosidl_typesupport_cpp
+[2.637s] [ 69%] [32m[1mLinking CXX shared library libtask_2_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[2.705s] [ 69%] Built target task_2_interfaces__rosidl_typesupport_introspection_cpp
+[2.811s] [ 71%] [32m[1mLinking CXX shared library libtask_2_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[2.865s] [ 74%] [32m[1mLinking CXX shared library libtask_2_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.873s] [ 74%] Built target task_2_interfaces__rosidl_typesupport_fastrtps_c
+[2.930s] [ 74%] Built target task_2_interfaces__rosidl_typesupport_fastrtps_cpp
+[2.961s] [ 74%] Built target task_2_interfaces
+[2.980s] [ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.303s] [ 76%] Built target task_2_interfaces__py
+[3.321s] [ 79%] [32mBuilding C object CMakeFiles/task_2_interfaces__rosidl_generator_py.dir/rosidl_generator_py/task_2_interfaces/msg/_joint_data_s.c.o[0m
+[3.321s] [ 82%] [32mBuilding C object CMakeFiles/task_2_interfaces__rosidl_generator_py.dir/rosidl_generator_py/task_2_interfaces/srv/_joint_state_s.c.o[0m
+[3.475s] [ 84%] [32m[1mLinking C shared library rosidl_generator_py/task_2_interfaces/libtask_2_interfaces__rosidl_generator_py.so[0m
+[3.515s] [ 84%] Built target task_2_interfaces__rosidl_generator_py
+[3.532s] [ 87%] [32mBuilding C object CMakeFiles/task_2_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/task_2_interfaces/_task_2_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.548s] [ 89%] [32mBuilding C object CMakeFiles/task_2_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/task_2_interfaces/_task_2_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[3.549s] [ 92%] [32mBuilding C object CMakeFiles/task_2_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/task_2_interfaces/_task_2_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.620s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/task_2_interfaces/task_2_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.623s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/task_2_interfaces/task_2_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.634s] [100%] [32m[1mLinking C shared library rosidl_generator_py/task_2_interfaces/task_2_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.653s] [100%] Built target task_2_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[3.654s] [100%] Built target task_2_interfaces__rosidl_typesupport_introspection_c__pyext
+[3.670s] [100%] Built target task_2_interfaces__rosidl_typesupport_c__pyext
+[3.679s] Invoked command in '/home/me597/lab1_ws/41/build/task_2_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/me597/lab1_ws/41/build/task_2_interfaces -- -j8 -l8
+[3.837s] Invoking command in '/home/me597/lab1_ws/41/build/task_2_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/me597/lab1_ws/41/build/task_2_interfaces
+[3.843s] -- Install configuration: ""
+[3.843s] -- Execute custom install script
+[3.843s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/ament_index/resource_index/rosidl_interfaces/task_2_interfaces
+[3.851s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__functions.h
+[3.858s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__struct.h
+[3.864s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__type_support.h
+[3.871s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/joint_data.h
+[3.877s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/rosidl_generator_c__visibility_control.h
+[3.883s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__functions.h
+[3.895s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__struct.h
+[3.904s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__type_support.h
+[3.910s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/joint_state.h
+[3.917s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/environment/library_path.sh
+[3.923s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/environment/library_path.dsv
+[3.931s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__rosidl_typesupport_fastrtps_c.h
+[3.937s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.943s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__rosidl_typesupport_fastrtps_c.h
+[3.950s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__builder.hpp
+[3.955s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__struct.hpp
+[3.961s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__traits.hpp
+[3.968s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/joint_data.hpp
+[3.975s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__builder.hpp
+[3.981s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__struct.hpp
+[3.987s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__traits.hpp
+[3.993s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/joint_state.hpp
+[4.000s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__rosidl_typesupport_fastrtps_cpp.hpp
+[4.007s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.016s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__rosidl_typesupport_fastrtps_cpp.hpp
+[4.038s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__rosidl_typesupport_introspection_c.h
+[4.038s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[4.044s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__rosidl_typesupport_introspection_c.h
+[4.051s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/msg/detail/joint_data__rosidl_typesupport_introspection_cpp.hpp
+[4.057s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/include/task_2_interfaces/task_2_interfaces/srv/detail/joint_state__rosidl_typesupport_introspection_cpp.hpp
+[4.064s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/environment/pythonpath.sh
+[4.071s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/environment/pythonpath.dsv
+[4.078s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[4.085s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[4.092s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[4.099s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[4.107s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/__init__.py
+[4.113s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/_task_2_interfaces_s.ep.rosidl_typesupport_c.c
+[4.121s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/_task_2_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[4.128s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/_task_2_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[4.136s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/libtask_2_interfaces__rosidl_generator_py.so
+[4.143s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/msg/__init__.py
+[4.150s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/msg/_joint_data.py
+[4.158s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/msg/_joint_data_s.c
+[4.163s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/srv/__init__.py
+[4.169s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/srv/_joint_state.py
+[4.176s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/srv/_joint_state_s.c
+[4.183s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/task_2_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.189s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/task_2_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.196s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/task_2_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.202s] -- Up-to-date symlink: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/task_2_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.203s] -- Up-to-date symlink: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/task_2_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.203s] -- Up-to-date symlink: /home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/task_2_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.203s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/msg/JointData.idl
+[4.210s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/srv/JointState.idl
+[4.216s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/msg/JointData.msg
+[4.225s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/srv/JointState.srv
+[4.230s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/srv/JointState_Request.msg
+[4.238s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/srv/JointState_Response.msg
+[4.246s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/ament_index/resource_index/package_run_dependencies/task_2_interfaces
+[4.252s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/ament_index/resource_index/parent_prefix_path/task_2_interfaces
+[4.259s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/environment/ament_prefix_path.sh
+[4.268s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/environment/ament_prefix_path.dsv
+[4.275s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/environment/path.sh
+[4.282s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/environment/path.dsv
+[4.288s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/local_setup.bash
+[4.295s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/local_setup.sh
+[4.301s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/local_setup.zsh
+[4.308s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/local_setup.dsv
+[4.314s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/package.dsv
+[4.321s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/ament_index/resource_index/packages/task_2_interfaces
+[4.328s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/rosidl_cmake-extras.cmake
+[4.334s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.341s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.347s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[4.354s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[4.361s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[4.371s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[4.378s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfacesConfig.cmake
+[4.385s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfacesConfig-version.cmake
+[4.391s] -- Symlinking: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/package.xml
+[4.398s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_generator_c.so
+[4.399s] -- Set runtime path of "/home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_generator_c.so" to ""
+[4.399s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_fastrtps_c.so
+[4.399s] -- Set runtime path of "/home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[4.399s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[4.400s] -- Set runtime path of "/home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[4.400s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_introspection_c.so
+[4.400s] -- Set runtime path of "/home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[4.400s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_c.so
+[4.401s] -- Set runtime path of "/home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_c.so" to ""
+[4.401s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_introspection_cpp.so
+[4.401s] -- Set runtime path of "/home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[4.401s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_cpp.so
+[4.402s] -- Set runtime path of "/home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_typesupport_cpp.so" to ""
+[4.438s] Listing '/home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces'...
+[4.438s] Compiling '/home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/__init__.py'...
+[4.438s] Listing '/home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/msg'...
+[4.438s] Compiling '/home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/msg/__init__.py'...
+[4.438s] Compiling '/home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/msg/_joint_data.py'...
+[4.438s] Listing '/home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/srv'...
+[4.438s] Compiling '/home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/srv/__init__.py'...
+[4.438s] Compiling '/home/me597/lab1_ws/41/install/task_2_interfaces/local/lib/python3.10/dist-packages/task_2_interfaces/srv/_joint_state.py'...
+[4.441s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_generator_py.so
+[4.441s] -- Set runtime path of "/home/me597/lab1_ws/41/install/task_2_interfaces/lib/libtask_2_interfaces__rosidl_generator_py.so" to ""
+[4.442s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/export_task_2_interfaces__rosidl_generator_cExport.cmake
+[4.442s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/export_task_2_interfaces__rosidl_generator_cExport-noconfig.cmake
+[4.442s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/export_task_2_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[4.442s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/export_task_2_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[4.442s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/export_task_2_interfaces__rosidl_generator_cppExport.cmake
+[4.442s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/export_task_2_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[4.442s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/export_task_2_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[4.443s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[4.443s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[4.443s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfaces__rosidl_typesupport_cExport.cmake
+[4.443s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[4.443s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[4.443s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[4.444s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfaces__rosidl_typesupport_cppExport.cmake
+[4.444s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/task_2_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[4.444s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/export_task_2_interfaces__rosidl_generator_pyExport.cmake
+[4.444s] -- Installing: /home/me597/lab1_ws/41/install/task_2_interfaces/share/task_2_interfaces/cmake/export_task_2_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[4.447s] Invoked command in '/home/me597/lab1_ws/41/build/task_2_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/me597/lab1_ws/41/build/task_2_interfaces

@@ -1,0 +1,33 @@
+[0.014s] Invoking command in '/home/me597/lab1_ws/41/build/task_2_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/me597/lab1_ws/41/task_2_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/me597/lab1_ws/41/install/task_2_interfaces
+[0.061s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.159s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.228s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.233s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.243s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.259s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.277s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.324s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.533s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.822s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.931s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.955s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.975s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.975s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.975s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.005s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.035s] -- Added test 'lint_cmake' to check CMake code style
+[1.037s] -- Added test 'xmllint' to check XML markup files
+[1.043s] -- Configuring done
+[1.103s] -- Generating done
+[1.106s] -- Build files have been written to: /home/me597/lab1_ws/41/build/task_2_interfaces
+[1.113s] Invoked command in '/home/me597/lab1_ws/41/build/task_2_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/me597/lab1_ws/41/task_2_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/me597/lab1_ws/41/install/task_2_interfaces
+[1.113s] Invoking command in '/home/me597/lab1_ws/41/build/task_2_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/me597/lab1_ws/41/build/task_2_interfaces -- -j8 -l8
+[1.147s] [35m[1mConsolidate compiler generated dependencies of target task_2_interfaces__rosidl_generator_c[0m
+[1.152s] failed to create symbolic link '/home/me597/lab1_ws/41/build/task_2_interfaces/ament_cmake_python/task_2_interfaces/task_2_interfaces' because existing path cannot be removed: Is a directory
+[1.153s] gmake[2]: *** [CMakeFiles/ament_cmake_python_symlink_task_2_interfaces.dir/build.make:70: CMakeFiles/ament_cmake_python_symlink_task_2_interfaces] Error 1
+[1.153s] gmake[1]: *** [CMakeFiles/Makefile2:421: CMakeFiles/ament_cmake_python_symlink_task_2_interfaces.dir/all] Error 2
+[1.153s] gmake[1]: *** Waiting for unfinished jobs....
+[1.154s] [  2%] Built target task_2_interfaces__cpp
+[1.166s] [ 12%] Built target task_2_interfaces__rosidl_generator_c
+[1.166s] gmake: *** [Makefile:146: all] Error 2
+[1.168s] Invoked command in '/home/me597/lab1_ws/41/build/task_2_interfaces' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/me597/lab1_ws/41/build/task_2_interfaces -- -j8 -l8

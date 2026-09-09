@@ -1,0 +1,4 @@
+[0.000000] (-) TimerEvent: {}
+[0.000295] (-) JobUnselected: {'identifier': 'task_1'}
+[0.000321] (-) JobUnselected: {'identifier': 'task_2_interfaces'}
+[0.000615] (-) EventReactorShutdown: {}
