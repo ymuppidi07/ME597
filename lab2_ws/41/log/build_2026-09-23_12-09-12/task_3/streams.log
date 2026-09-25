@@ -1,0 +1,24 @@
+[0.460s] Invoking command in '/home/me597/ros2/lab2_ws/41/task_3': PYTHONPATH=/home/me597/ros2/lab2_ws/41/build/task_3/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab2_ws/41/install/task_3/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/task_3 build --build-base /home/me597/ros2/lab2_ws/41/build/task_3/build install --record /home/me597/ros2/lab2_ws/41/build/task_3/install.log --single-version-externally-managed install_data
+[0.611s] running egg_info
+[0.612s] writing ../build/task_3/task_3.egg-info/PKG-INFO
+[0.612s] writing dependency_links to ../build/task_3/task_3.egg-info/dependency_links.txt
+[0.612s] writing entry points to ../build/task_3/task_3.egg-info/entry_points.txt
+[0.612s] writing requirements to ../build/task_3/task_3.egg-info/requires.txt
+[0.612s] writing top-level names to ../build/task_3/task_3.egg-info/top_level.txt
+[0.613s] reading manifest file '../build/task_3/task_3.egg-info/SOURCES.txt'
+[0.616s] writing manifest file '../build/task_3/task_3.egg-info/SOURCES.txt'
+[0.616s] running build
+[0.616s] running build_py
+[0.616s] copying task_3/pid_controller.py -> /home/me597/ros2/lab2_ws/41/build/task_3/build/lib/task_3
+[0.616s] running install
+[0.616s] running install_lib
+[0.617s] copying /home/me597/ros2/lab2_ws/41/build/task_3/build/lib/task_3/pid_controller.py -> /home/me597/ros2/lab2_ws/41/install/task_3/lib/python3.10/site-packages/task_3
+[0.617s] byte-compiling /home/me597/ros2/lab2_ws/41/install/task_3/lib/python3.10/site-packages/task_3/pid_controller.py to pid_controller.cpython-310.pyc
+[0.618s] running install_data
+[0.618s] running install_egg_info
+[0.621s] removing '/home/me597/ros2/lab2_ws/41/install/task_3/lib/python3.10/site-packages/task_3-0.0.0-py3.10.egg-info' (and everything under it)
+[0.621s] Copying ../build/task_3/task_3.egg-info to /home/me597/ros2/lab2_ws/41/install/task_3/lib/python3.10/site-packages/task_3-0.0.0-py3.10.egg-info
+[0.622s] running install_scripts
+[0.635s] Installing pid_speed_controller script to /home/me597/ros2/lab2_ws/41/install/task_3/lib/task_3
+[0.636s] writing list of installed files to '/home/me597/ros2/lab2_ws/41/build/task_3/install.log'
+[0.649s] Invoked command in '/home/me597/ros2/lab2_ws/41/task_3' returned '0': PYTHONPATH=/home/me597/ros2/lab2_ws/41/build/task_3/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab2_ws/41/install/task_3/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/task_3 build --build-base /home/me597/ros2/lab2_ws/41/build/task_3/build install --record /home/me597/ros2/lab2_ws/41/build/task_3/install.log --single-version-externally-managed install_data

@@ -1,0 +1,28 @@
+[0.418s] Invoking command in '/home/me597/ros2/lab2_ws/build/task_3': PYTHONPATH=/home/me597/ros2/lab2_ws/build/task_3/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab2_ws/install/task_3/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/me597/ros2/lab2_ws/build/task_3/build --no-deps symlink_data
+[0.578s] running develop
+[0.579s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.
+[0.579s]   warnings.warn(
+[0.670s] running egg_info
+[0.670s] creating task_3.egg-info
+[0.670s] writing task_3.egg-info/PKG-INFO
+[0.670s] writing dependency_links to task_3.egg-info/dependency_links.txt
+[0.670s] writing entry points to task_3.egg-info/entry_points.txt
+[0.670s] writing requirements to task_3.egg-info/requires.txt
+[0.670s] writing top-level names to task_3.egg-info/top_level.txt
+[0.670s] writing manifest file 'task_3.egg-info/SOURCES.txt'
+[0.671s] reading manifest file 'task_3.egg-info/SOURCES.txt'
+[0.671s] writing manifest file 'task_3.egg-info/SOURCES.txt'
+[0.672s] running build_ext
+[0.672s] Creating /home/me597/ros2/lab2_ws/install/task_3/lib/python3.10/site-packages/task-3.egg-link (link to .)
+[0.673s] Installing pid_speed_controller script to /home/me597/ros2/lab2_ws/install/task_3/lib/task_3
+[0.673s] 
+[0.673s] Installed /home/me597/ros2/lab2_ws/build/task_3
+[0.673s] running symlink_data
+[0.673s] creating /home/me597/ros2/lab2_ws/install/task_3/share/ament_index
+[0.673s] creating /home/me597/ros2/lab2_ws/install/task_3/share/ament_index/resource_index
+[0.673s] creating /home/me597/ros2/lab2_ws/install/task_3/share/ament_index/resource_index/packages
+[0.673s] symbolically linking /home/me597/ros2/lab2_ws/build/task_3/resource/task_3 -> /home/me597/ros2/lab2_ws/install/task_3/share/ament_index/resource_index/packages
+[0.673s] symbolically linking /home/me597/ros2/lab2_ws/build/task_3/package.xml -> /home/me597/ros2/lab2_ws/install/task_3/share/task_3
+[0.673s] creating /home/me597/ros2/lab2_ws/install/task_3/share/task_3/launch
+[0.673s] symbolically linking /home/me597/ros2/lab2_ws/build/task_3/launch/pid_control_launch.py -> /home/me597/ros2/lab2_ws/install/task_3/share/task_3/launch
+[0.687s] Invoked command in '/home/me597/ros2/lab2_ws/build/task_3' returned '0': PYTHONPATH=/home/me597/ros2/lab2_ws/build/task_3/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab2_ws/install/task_3/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/me597/ros2/lab2_ws/build/task_3/build --no-deps symlink_data
