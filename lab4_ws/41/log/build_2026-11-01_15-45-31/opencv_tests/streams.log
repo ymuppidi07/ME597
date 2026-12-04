@@ -1,0 +1,23 @@
+[0.620s] Invoking command in '/home/me597/ros2/lab4_ws/41/vision_opencv/opencv_tests': CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/lab4_ws/41/install/vision_opencv:/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/sim_ws/install/turtlebot3_gazebo LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:/home/me597/ros2/lab4_ws/41/install/image_geometry/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/opencv_tests/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/opencv_tests build --build-base /home/me597/ros2/lab4_ws/41/build/opencv_tests/build install --record /home/me597/ros2/lab4_ws/41/build/opencv_tests/install.log --install-scripts $base/lib/opencv_tests --single-version-externally-managed install_data
+[0.766s] running egg_info
+[0.766s] writing ../../build/opencv_tests/opencv_tests.egg-info/PKG-INFO
+[0.767s] writing dependency_links to ../../build/opencv_tests/opencv_tests.egg-info/dependency_links.txt
+[0.767s] writing entry points to ../../build/opencv_tests/opencv_tests.egg-info/entry_points.txt
+[0.767s] writing requirements to ../../build/opencv_tests/opencv_tests.egg-info/requires.txt
+[0.767s] writing top-level names to ../../build/opencv_tests/opencv_tests.egg-info/top_level.txt
+[0.768s] reading manifest file '../../build/opencv_tests/opencv_tests.egg-info/SOURCES.txt'
+[0.769s] writing manifest file '../../build/opencv_tests/opencv_tests.egg-info/SOURCES.txt'
+[0.769s] running build
+[0.770s] running build_py
+[0.770s] running install
+[0.770s] running install_lib
+[0.770s] running install_data
+[0.770s] running install_egg_info
+[0.772s] removing '/home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages/opencv_tests-3.2.1-py3.10.egg-info' (and everything under it)
+[0.773s] Copying ../../build/opencv_tests/opencv_tests.egg-info to /home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages/opencv_tests-3.2.1-py3.10.egg-info
+[0.773s] running install_scripts
+[0.786s] Installing broadcast script to /home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/opencv_tests
+[0.786s] Installing rosfacedetect script to /home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/opencv_tests
+[0.786s] Installing source script to /home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/opencv_tests
+[0.786s] writing list of installed files to '/home/me597/ros2/lab4_ws/41/build/opencv_tests/install.log'
+[0.801s] Invoked command in '/home/me597/ros2/lab4_ws/41/vision_opencv/opencv_tests' returned '0': CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/lab4_ws/41/install/vision_opencv:/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/sim_ws/install/turtlebot3_gazebo LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:/home/me597/ros2/lab4_ws/41/install/image_geometry/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/opencv_tests/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/opencv_tests build --build-base /home/me597/ros2/lab4_ws/41/build/opencv_tests/build install --record /home/me597/ros2/lab4_ws/41/build/opencv_tests/install.log --install-scripts $base/lib/opencv_tests --single-version-externally-managed install_data

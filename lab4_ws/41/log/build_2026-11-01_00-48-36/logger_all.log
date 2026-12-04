@@ -1,0 +1,405 @@
+[0.247s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.248s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x71278ef55c60>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x71278ef55660>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x71278ef55660>>, mixin_verb=('build',))
+[0.583s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.583s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.583s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.583s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.583s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.583s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.583s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/me597/ros2/lab4_ws/41'
+[0.583s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.583s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.583s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.583s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.583s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.583s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.583s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.583s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.583s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(task_5) by extensions ['ignore', 'ignore_ament_install']
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(task_5) by extension 'ignore'
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(task_5) by extension 'ignore_ament_install'
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(task_5) by extensions ['colcon_pkg']
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(task_5) by extension 'colcon_pkg'
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(task_5) by extensions ['colcon_meta']
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(task_5) by extension 'colcon_meta'
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(task_5) by extensions ['ros']
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(task_5) by extension 'ros'
+[0.601s] DEBUG:colcon.colcon_core.package_identification:Package 'task_5' with type 'ros.ament_python' and name 'task_5'
+[0.601s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extensions ['ignore', 'ignore_ament_install']
+[0.601s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extension 'ignore'
+[0.601s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extension 'ignore_ament_install'
+[0.601s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extensions ['colcon_pkg']
+[0.601s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extension 'colcon_pkg'
+[0.601s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extensions ['colcon_meta']
+[0.601s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extension 'colcon_meta'
+[0.601s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extensions ['ros']
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extension 'ros'
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extensions ['cmake', 'python']
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extension 'cmake'
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extension 'python'
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extensions ['python_setup_py']
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extension 'python_setup_py'
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/cv_bridge) by extensions ['ignore', 'ignore_ament_install']
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/cv_bridge) by extension 'ignore'
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/cv_bridge) by extension 'ignore_ament_install'
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/cv_bridge) by extensions ['colcon_pkg']
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/cv_bridge) by extension 'colcon_pkg'
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/cv_bridge) by extensions ['colcon_meta']
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/cv_bridge) by extension 'colcon_meta'
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/cv_bridge) by extensions ['ros']
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/cv_bridge) by extension 'ros'
+[0.603s] DEBUG:colcon.colcon_core.package_identification:Package 'vision_opencv/cv_bridge' with type 'ros.ament_cmake' and name 'cv_bridge'
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/image_geometry) by extensions ['ignore', 'ignore_ament_install']
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/image_geometry) by extension 'ignore'
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/image_geometry) by extension 'ignore_ament_install'
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/image_geometry) by extensions ['colcon_pkg']
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/image_geometry) by extension 'colcon_pkg'
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/image_geometry) by extensions ['colcon_meta']
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/image_geometry) by extension 'colcon_meta'
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/image_geometry) by extensions ['ros']
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/image_geometry) by extension 'ros'
+[0.604s] DEBUG:colcon.colcon_core.package_identification:Package 'vision_opencv/image_geometry' with type 'ros.ament_cmake' and name 'image_geometry'
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/opencv_tests) by extensions ['ignore', 'ignore_ament_install']
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/opencv_tests) by extension 'ignore'
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/opencv_tests) by extension 'ignore_ament_install'
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/opencv_tests) by extensions ['colcon_pkg']
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/opencv_tests) by extension 'colcon_pkg'
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/opencv_tests) by extensions ['colcon_meta']
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/opencv_tests) by extension 'colcon_meta'
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/opencv_tests) by extensions ['ros']
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/opencv_tests) by extension 'ros'
+[0.605s] DEBUG:colcon.colcon_core.package_identification:Package 'vision_opencv/opencv_tests' with type 'ros.ament_python' and name 'opencv_tests'
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/vision_opencv) by extensions ['ignore', 'ignore_ament_install']
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/vision_opencv) by extension 'ignore'
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/vision_opencv) by extension 'ignore_ament_install'
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/vision_opencv) by extensions ['colcon_pkg']
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/vision_opencv) by extension 'colcon_pkg'
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/vision_opencv) by extensions ['colcon_meta']
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/vision_opencv) by extension 'colcon_meta'
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/vision_opencv) by extensions ['ros']
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/vision_opencv) by extension 'ros'
+[0.606s] DEBUG:colcon.colcon_core.package_identification:Package 'vision_opencv/vision_opencv' with type 'ros.ament_cmake' and name 'vision_opencv'
+[0.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.640s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.640s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.644s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/me597/ros2/sim_ws/install
+[0.646s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 337 installed packages in /opt/ros/humble
+[0.647s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.680s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'cv_bridge' is in: /opt/ros/humble
+	'image_geometry' is in: /opt/ros/humble
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding cv_bridge image_geometry
+
+This may be promoted to an error in a future release of colcon-override-check.
+[0.680s] Level 5:colcon.colcon_core.verb:set package 'cv_bridge' build argument 'cmake_args' from command line to 'None'
+[0.680s] Level 5:colcon.colcon_core.verb:set package 'cv_bridge' build argument 'cmake_target' from command line to 'None'
+[0.680s] Level 5:colcon.colcon_core.verb:set package 'cv_bridge' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.680s] Level 5:colcon.colcon_core.verb:set package 'cv_bridge' build argument 'cmake_clean_cache' from command line to 'False'
+[0.680s] Level 5:colcon.colcon_core.verb:set package 'cv_bridge' build argument 'cmake_clean_first' from command line to 'False'
+[0.680s] Level 5:colcon.colcon_core.verb:set package 'cv_bridge' build argument 'cmake_force_configure' from command line to 'False'
+[0.680s] Level 5:colcon.colcon_core.verb:set package 'cv_bridge' build argument 'ament_cmake_args' from command line to 'None'
+[0.680s] Level 5:colcon.colcon_core.verb:set package 'cv_bridge' build argument 'catkin_cmake_args' from command line to 'None'
+[0.680s] Level 5:colcon.colcon_core.verb:set package 'cv_bridge' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.680s] DEBUG:colcon.colcon_core.verb:Building package 'cv_bridge' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/me597/ros2/lab4_ws/41/build/cv_bridge', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/me597/ros2/lab4_ws/41/install/cv_bridge', 'merge_install': False, 'path': '/home/me597/ros2/lab4_ws/41/vision_opencv/cv_bridge', 'symlink_install': False, 'test_result_base': None}
+[0.681s] Level 5:colcon.colcon_core.verb:set package 'image_geometry' build argument 'cmake_args' from command line to 'None'
+[0.681s] Level 5:colcon.colcon_core.verb:set package 'image_geometry' build argument 'cmake_target' from command line to 'None'
+[0.681s] Level 5:colcon.colcon_core.verb:set package 'image_geometry' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.681s] Level 5:colcon.colcon_core.verb:set package 'image_geometry' build argument 'cmake_clean_cache' from command line to 'False'
+[0.681s] Level 5:colcon.colcon_core.verb:set package 'image_geometry' build argument 'cmake_clean_first' from command line to 'False'
+[0.681s] Level 5:colcon.colcon_core.verb:set package 'image_geometry' build argument 'cmake_force_configure' from command line to 'False'
+[0.681s] Level 5:colcon.colcon_core.verb:set package 'image_geometry' build argument 'ament_cmake_args' from command line to 'None'
+[0.681s] Level 5:colcon.colcon_core.verb:set package 'image_geometry' build argument 'catkin_cmake_args' from command line to 'None'
+[0.681s] Level 5:colcon.colcon_core.verb:set package 'image_geometry' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.681s] DEBUG:colcon.colcon_core.verb:Building package 'image_geometry' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/me597/ros2/lab4_ws/41/build/image_geometry', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/me597/ros2/lab4_ws/41/install/image_geometry', 'merge_install': False, 'path': '/home/me597/ros2/lab4_ws/41/vision_opencv/image_geometry', 'symlink_install': False, 'test_result_base': None}
+[0.681s] Level 5:colcon.colcon_core.verb:set package 'opencv_tests' build argument 'cmake_args' from command line to 'None'
+[0.681s] Level 5:colcon.colcon_core.verb:set package 'opencv_tests' build argument 'cmake_target' from command line to 'None'
+[0.681s] Level 5:colcon.colcon_core.verb:set package 'opencv_tests' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.681s] Level 5:colcon.colcon_core.verb:set package 'opencv_tests' build argument 'cmake_clean_cache' from command line to 'False'
+[0.681s] Level 5:colcon.colcon_core.verb:set package 'opencv_tests' build argument 'cmake_clean_first' from command line to 'False'
+[0.681s] Level 5:colcon.colcon_core.verb:set package 'opencv_tests' build argument 'cmake_force_configure' from command line to 'False'
+[0.681s] Level 5:colcon.colcon_core.verb:set package 'opencv_tests' build argument 'ament_cmake_args' from command line to 'None'
+[0.681s] Level 5:colcon.colcon_core.verb:set package 'opencv_tests' build argument 'catkin_cmake_args' from command line to 'None'
+[0.681s] Level 5:colcon.colcon_core.verb:set package 'opencv_tests' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.681s] DEBUG:colcon.colcon_core.verb:Building package 'opencv_tests' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/me597/ros2/lab4_ws/41/build/opencv_tests', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/me597/ros2/lab4_ws/41/install/opencv_tests', 'merge_install': False, 'path': '/home/me597/ros2/lab4_ws/41/vision_opencv/opencv_tests', 'symlink_install': False, 'test_result_base': None}
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'task_5' build argument 'cmake_args' from command line to 'None'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'task_5' build argument 'cmake_target' from command line to 'None'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'task_5' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'task_5' build argument 'cmake_clean_cache' from command line to 'False'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'task_5' build argument 'cmake_clean_first' from command line to 'False'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'task_5' build argument 'cmake_force_configure' from command line to 'False'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'task_5' build argument 'ament_cmake_args' from command line to 'None'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'task_5' build argument 'catkin_cmake_args' from command line to 'None'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'task_5' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.682s] DEBUG:colcon.colcon_core.verb:Building package 'task_5' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/me597/ros2/lab4_ws/41/build/task_5', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/me597/ros2/lab4_ws/41/install/task_5', 'merge_install': False, 'path': '/home/me597/ros2/lab4_ws/41/task_5', 'symlink_install': False, 'test_result_base': None}
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'vision_opencv' build argument 'cmake_args' from command line to 'None'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'vision_opencv' build argument 'cmake_target' from command line to 'None'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'vision_opencv' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'vision_opencv' build argument 'cmake_clean_cache' from command line to 'False'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'vision_opencv' build argument 'cmake_clean_first' from command line to 'False'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'vision_opencv' build argument 'cmake_force_configure' from command line to 'False'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'vision_opencv' build argument 'ament_cmake_args' from command line to 'None'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'vision_opencv' build argument 'catkin_cmake_args' from command line to 'None'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'vision_opencv' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.682s] DEBUG:colcon.colcon_core.verb:Building package 'vision_opencv' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/me597/ros2/lab4_ws/41/build/vision_opencv', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/me597/ros2/lab4_ws/41/install/vision_opencv', 'merge_install': False, 'path': '/home/me597/ros2/lab4_ws/41/vision_opencv/vision_opencv', 'symlink_install': False, 'test_result_base': None}
+[0.682s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.684s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.684s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/me597/ros2/lab4_ws/41/vision_opencv/cv_bridge' with build type 'ament_cmake'
+[0.684s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/me597/ros2/lab4_ws/41/vision_opencv/cv_bridge'
+[0.690s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.690s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.690s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.694s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/me597/ros2/lab4_ws/41/vision_opencv/image_geometry' with build type 'ament_cmake'
+[0.694s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/me597/ros2/lab4_ws/41/vision_opencv/image_geometry'
+[0.694s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.694s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.702s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/me597/ros2/lab4_ws/41/build/cv_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake /home/me597/ros2/lab4_ws/41/vision_opencv/cv_bridge -DCMAKE_INSTALL_PREFIX=/home/me597/ros2/lab4_ws/41/install/cv_bridge
+[0.710s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/me597/ros2/lab4_ws/41/build/image_geometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake /home/me597/ros2/lab4_ws/41/vision_opencv/image_geometry -DCMAKE_INSTALL_PREFIX=/home/me597/ros2/lab4_ws/41/install/image_geometry
+[1.294s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/me597/ros2/lab4_ws/41/build/image_geometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake /home/me597/ros2/lab4_ws/41/vision_opencv/image_geometry -DCMAKE_INSTALL_PREFIX=/home/me597/ros2/lab4_ws/41/install/image_geometry
+[1.296s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/me597/ros2/lab4_ws/41/build/image_geometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake --build /home/me597/ros2/lab4_ws/41/build/image_geometry -- -j8 -l8
+[2.397s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/me597/ros2/lab4_ws/41/build/cv_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake /home/me597/ros2/lab4_ws/41/vision_opencv/cv_bridge -DCMAKE_INSTALL_PREFIX=/home/me597/ros2/lab4_ws/41/install/cv_bridge
+[2.397s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/me597/ros2/lab4_ws/41/build/cv_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake --build /home/me597/ros2/lab4_ws/41/build/cv_bridge -- -j8 -l8
+[4.733s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/me597/ros2/lab4_ws/41/build/image_geometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake --build /home/me597/ros2/lab4_ws/41/build/image_geometry -- -j8 -l8
+[4.742s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/me597/ros2/lab4_ws/41/build/image_geometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake --install /home/me597/ros2/lab4_ws/41/build/image_geometry
+[4.795s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(image_geometry)
+[4.796s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/me597/ros2/lab4_ws/41/build/image_geometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake --install /home/me597/ros2/lab4_ws/41/build/image_geometry
+[4.801s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/image_geometry' for CMake module files
+[4.802s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/image_geometry' for CMake config files
+[4.802s] Level 1:colcon.colcon_core.shell:create_environment_hook('image_geometry', 'cmake_prefix_path')
+[4.802s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/hook/cmake_prefix_path.ps1'
+[4.803s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/hook/cmake_prefix_path.dsv'
+[4.804s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/hook/cmake_prefix_path.sh'
+[4.805s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/image_geometry/lib'
+[4.806s] Level 1:colcon.colcon_core.shell:create_environment_hook('image_geometry', 'ld_library_path_lib')
+[4.806s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/hook/ld_library_path_lib.ps1'
+[4.806s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/hook/ld_library_path_lib.dsv'
+[4.806s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/hook/ld_library_path_lib.sh'
+[4.807s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/image_geometry/bin'
+[4.807s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/image_geometry/lib/pkgconfig/image_geometry.pc'
+[4.807s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/image_geometry/lib/python3.10/site-packages'
+[4.807s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/image_geometry/bin'
+[4.808s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/package.ps1'
+[4.809s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/package.dsv'
+[4.810s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/package.sh'
+[4.811s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/package.bash'
+[4.812s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/package.zsh'
+[4.812s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/me597/ros2/lab4_ws/41/install/image_geometry/share/colcon-core/packages/image_geometry)
+[4.813s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(image_geometry)
+[4.813s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/image_geometry' for CMake module files
+[4.813s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/image_geometry' for CMake config files
+[4.814s] Level 1:colcon.colcon_core.shell:create_environment_hook('image_geometry', 'cmake_prefix_path')
+[4.814s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/hook/cmake_prefix_path.ps1'
+[4.815s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/hook/cmake_prefix_path.dsv'
+[4.815s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/hook/cmake_prefix_path.sh'
+[4.815s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/image_geometry/lib'
+[4.816s] Level 1:colcon.colcon_core.shell:create_environment_hook('image_geometry', 'ld_library_path_lib')
+[4.816s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/hook/ld_library_path_lib.ps1'
+[4.816s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/hook/ld_library_path_lib.dsv'
+[4.816s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/hook/ld_library_path_lib.sh'
+[4.817s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/image_geometry/bin'
+[4.817s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/image_geometry/lib/pkgconfig/image_geometry.pc'
+[4.817s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/image_geometry/lib/python3.10/site-packages'
+[4.817s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/image_geometry/bin'
+[4.817s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/package.ps1'
+[4.818s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/package.dsv'
+[4.818s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/package.sh'
+[4.819s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/package.bash'
+[4.819s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/image_geometry/share/image_geometry/package.zsh'
+[4.819s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/me597/ros2/lab4_ws/41/install/image_geometry/share/colcon-core/packages/image_geometry)
+[10.105s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/me597/ros2/lab4_ws/41/build/cv_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake --build /home/me597/ros2/lab4_ws/41/build/cv_bridge -- -j8 -l8
+[10.108s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/me597/ros2/lab4_ws/41/build/cv_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake --install /home/me597/ros2/lab4_ws/41/build/cv_bridge
+[10.156s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cv_bridge)
+[10.157s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/me597/ros2/lab4_ws/41/build/cv_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake --install /home/me597/ros2/lab4_ws/41/build/cv_bridge
+[10.157s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/cv_bridge' for CMake module files
+[10.158s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/cv_bridge' for CMake config files
+[10.158s] Level 1:colcon.colcon_core.shell:create_environment_hook('cv_bridge', 'cmake_prefix_path')
+[10.159s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/hook/cmake_prefix_path.ps1'
+[10.159s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/hook/cmake_prefix_path.dsv'
+[10.160s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/hook/cmake_prefix_path.sh'
+[10.160s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib'
+[10.160s] Level 1:colcon.colcon_core.shell:create_environment_hook('cv_bridge', 'ld_library_path_lib')
+[10.160s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/hook/ld_library_path_lib.ps1'
+[10.161s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/hook/ld_library_path_lib.dsv'
+[10.161s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/hook/ld_library_path_lib.sh'
+[10.161s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/cv_bridge/bin'
+[10.162s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib/pkgconfig/cv_bridge.pc'
+[10.162s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib/python3.10/site-packages'
+[10.162s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/cv_bridge/bin'
+[10.162s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/package.ps1'
+[10.163s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/package.dsv'
+[10.163s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/package.sh'
+[10.163s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/package.bash'
+[10.164s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/package.zsh'
+[10.164s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/colcon-core/packages/cv_bridge)
+[10.164s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cv_bridge)
+[10.165s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/cv_bridge' for CMake module files
+[10.165s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/cv_bridge' for CMake config files
+[10.166s] Level 1:colcon.colcon_core.shell:create_environment_hook('cv_bridge', 'cmake_prefix_path')
+[10.166s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/hook/cmake_prefix_path.ps1'
+[10.166s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/hook/cmake_prefix_path.dsv'
+[10.166s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/hook/cmake_prefix_path.sh'
+[10.167s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib'
+[10.167s] Level 1:colcon.colcon_core.shell:create_environment_hook('cv_bridge', 'ld_library_path_lib')
+[10.167s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/hook/ld_library_path_lib.ps1'
+[10.167s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/hook/ld_library_path_lib.dsv'
+[10.168s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/hook/ld_library_path_lib.sh'
+[10.168s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/cv_bridge/bin'
+[10.168s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib/pkgconfig/cv_bridge.pc'
+[10.168s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib/python3.10/site-packages'
+[10.169s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/cv_bridge/bin'
+[10.169s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/package.ps1'
+[10.169s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/package.dsv'
+[10.170s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/package.sh'
+[10.170s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/package.bash'
+[10.171s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/package.zsh'
+[10.171s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/me597/ros2/lab4_ws/41/install/cv_bridge/share/colcon-core/packages/cv_bridge)
+[10.171s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/me597/ros2/lab4_ws/41/vision_opencv/opencv_tests' with build type 'ament_python'
+[10.171s] Level 1:colcon.colcon_core.shell:create_environment_hook('opencv_tests', 'ament_prefix_path')
+[10.172s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/opencv_tests/share/opencv_tests/hook/ament_prefix_path.ps1'
+[10.173s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/me597/ros2/lab4_ws/41/install/opencv_tests/share/opencv_tests/hook/ament_prefix_path.dsv'
+[10.173s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/opencv_tests/share/opencv_tests/hook/ament_prefix_path.sh'
+[10.173s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[10.173s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[10.176s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/me597/ros2/lab4_ws/41/task_5' with build type 'ament_python'
+[10.176s] Level 1:colcon.colcon_core.shell:create_environment_hook('task_5', 'ament_prefix_path')
+[10.177s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/task_5/share/task_5/hook/ament_prefix_path.ps1'
+[10.177s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/me597/ros2/lab4_ws/41/install/task_5/share/task_5/hook/ament_prefix_path.dsv'
+[10.178s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/task_5/share/task_5/hook/ament_prefix_path.sh'
+[10.178s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[10.178s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[10.181s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/me597/ros2/lab4_ws/41/vision_opencv/vision_opencv' with build type 'ament_cmake'
+[10.181s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/me597/ros2/lab4_ws/41/vision_opencv/vision_opencv'
+[10.182s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[10.182s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[10.368s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/me597/ros2/lab4_ws/41/vision_opencv/opencv_tests'
+[10.368s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[10.368s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[10.562s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/me597/ros2/lab4_ws/41/task_5'
+[10.562s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[10.562s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[10.571s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/me597/ros2/lab4_ws/41/build/vision_opencv': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/sim_ws/install/turtlebot3_gazebo:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry/lib:/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/install/image_geometry/local/lib/python3.10/dist-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/me597/ros2/lab4_ws/41/vision_opencv/vision_opencv -DCMAKE_INSTALL_PREFIX=/home/me597/ros2/lab4_ws/41/install/vision_opencv
+[10.764s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/me597/ros2/lab4_ws/41/build/vision_opencv' returned '0': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/sim_ws/install/turtlebot3_gazebo:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry/lib:/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/install/image_geometry/local/lib/python3.10/dist-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/me597/ros2/lab4_ws/41/vision_opencv/vision_opencv -DCMAKE_INSTALL_PREFIX=/home/me597/ros2/lab4_ws/41/install/vision_opencv
+[10.764s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/me597/ros2/lab4_ws/41/build/vision_opencv': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/sim_ws/install/turtlebot3_gazebo:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry/lib:/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/install/image_geometry/local/lib/python3.10/dist-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/me597/ros2/lab4_ws/41/build/vision_opencv -- -j8 -l8
+[10.801s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/me597/ros2/lab4_ws/41/build/vision_opencv' returned '0': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/sim_ws/install/turtlebot3_gazebo:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry/lib:/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/install/image_geometry/local/lib/python3.10/dist-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/me597/ros2/lab4_ws/41/build/vision_opencv -- -j8 -l8
+[10.802s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/me597/ros2/lab4_ws/41/build/vision_opencv': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/sim_ws/install/turtlebot3_gazebo:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry/lib:/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/install/image_geometry/local/lib/python3.10/dist-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/me597/ros2/lab4_ws/41/build/vision_opencv
+[10.820s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(vision_opencv)
+[10.821s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/vision_opencv' for CMake module files
+[10.821s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/me597/ros2/lab4_ws/41/build/vision_opencv' returned '0': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/sim_ws/install/turtlebot3_gazebo:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry/lib:/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/install/image_geometry/local/lib/python3.10/dist-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/me597/ros2/lab4_ws/41/build/vision_opencv
+[10.822s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/vision_opencv' for CMake config files
+[10.822s] Level 1:colcon.colcon_core.shell:create_environment_hook('vision_opencv', 'cmake_prefix_path')
+[10.822s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/hook/cmake_prefix_path.ps1'
+[10.823s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/hook/cmake_prefix_path.dsv'
+[10.823s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/hook/cmake_prefix_path.sh'
+[10.824s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/vision_opencv/bin'
+[10.824s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/vision_opencv/lib/pkgconfig/vision_opencv.pc'
+[10.824s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/vision_opencv/lib/python3.10/site-packages'
+[10.824s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/vision_opencv/bin'
+[10.824s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/package.ps1'
+[10.825s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/package.dsv'
+[10.825s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/package.sh'
+[10.826s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/package.bash'
+[10.826s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/package.zsh'
+[10.826s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/me597/ros2/lab4_ws/41/install/vision_opencv/share/colcon-core/packages/vision_opencv)
+[10.827s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(vision_opencv)
+[10.827s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/vision_opencv' for CMake module files
+[10.827s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/vision_opencv' for CMake config files
+[10.827s] Level 1:colcon.colcon_core.shell:create_environment_hook('vision_opencv', 'cmake_prefix_path')
+[10.828s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/hook/cmake_prefix_path.ps1'
+[10.828s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/hook/cmake_prefix_path.dsv'
+[10.828s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/hook/cmake_prefix_path.sh'
+[10.829s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/vision_opencv/bin'
+[10.829s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/vision_opencv/lib/pkgconfig/vision_opencv.pc'
+[10.829s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/vision_opencv/lib/python3.10/site-packages'
+[10.829s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/vision_opencv/bin'
+[10.829s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/package.ps1'
+[10.830s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/package.dsv'
+[10.831s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/package.sh'
+[10.831s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/package.bash'
+[10.832s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/package.zsh'
+[10.832s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/me597/ros2/lab4_ws/41/install/vision_opencv/share/colcon-core/packages/vision_opencv)
+[10.857s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: clean, symlink_data, install_lib, setopt, rotate, test, saveopts, install, register, install_egg_info, develop, build_py, install_scripts, bdist_rpm, upload, sdist, bdist_dumb, install_headers, upload_docs, build_ext, bdist, install_data, alias, dist_info, build_clib, bdist_egg, egg_info, bdist_wheel, easy_install, build_scripts, build, check
+[10.859s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: clean, symlink_data, install_lib, setopt, rotate, test, saveopts, install, register, install_egg_info, develop, build_py, install_scripts, bdist_rpm, upload, sdist, bdist_dumb, install_headers, upload_docs, build_ext, bdist, install_data, alias, dist_info, build_clib, bdist_egg, egg_info, bdist_wheel, easy_install, build_scripts, build, check
+[10.862s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/me597/ros2/lab4_ws/41/build/opencv_tests': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/opencv_tests/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/me597/ros2/lab4_ws/41/build/opencv_tests/build
+[10.862s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/me597/ros2/lab4_ws/41/build/task_5': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/me597/ros2/lab4_ws/41/build/task_5/build
+[11.168s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/me597/ros2/lab4_ws/41/build/opencv_tests' returned '0': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/opencv_tests/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/me597/ros2/lab4_ws/41/build/opencv_tests/build
+[11.170s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/me597/ros2/lab4_ws/41/vision_opencv/opencv_tests': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/opencv_tests/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/opencv_tests build --build-base /home/me597/ros2/lab4_ws/41/build/opencv_tests/build install --record /home/me597/ros2/lab4_ws/41/build/opencv_tests/install.log --install-scripts $base/lib/opencv_tests --single-version-externally-managed install_data --force
+[11.173s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/me597/ros2/lab4_ws/41/build/task_5' returned '0': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/me597/ros2/lab4_ws/41/build/task_5/build
+[11.174s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/me597/ros2/lab4_ws/41/task_5': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/task_5 build --build-base /home/me597/ros2/lab4_ws/41/build/task_5/build install --record /home/me597/ros2/lab4_ws/41/build/task_5/install.log --install-scripts $base/lib/task_5 --single-version-externally-managed install_data --force
+[11.393s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/task_5' for CMake module files
+[11.394s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/me597/ros2/lab4_ws/41/task_5' returned '0': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/task_5 build --build-base /home/me597/ros2/lab4_ws/41/build/task_5/build install --record /home/me597/ros2/lab4_ws/41/build/task_5/install.log --install-scripts $base/lib/task_5 --single-version-externally-managed install_data --force
+[11.394s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/task_5' for CMake config files
+[11.394s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/task_5/lib'
+[11.394s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/task_5/bin'
+[11.395s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/task_5/lib/pkgconfig/task_5.pc'
+[11.395s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages'
+[11.395s] Level 1:colcon.colcon_core.shell:create_environment_hook('task_5', 'pythonpath')
+[11.395s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/task_5/share/task_5/hook/pythonpath.ps1'
+[11.395s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/me597/ros2/lab4_ws/41/install/task_5/share/task_5/hook/pythonpath.dsv'
+[11.396s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/task_5/share/task_5/hook/pythonpath.sh'
+[11.396s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/task_5/bin'
+[11.397s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(task_5)
+[11.397s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/task_5/share/task_5/package.ps1'
+[11.397s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/me597/ros2/lab4_ws/41/install/task_5/share/task_5/package.dsv'
+[11.398s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/task_5/share/task_5/package.sh'
+[11.398s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/task_5/share/task_5/package.bash'
+[11.398s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/task_5/share/task_5/package.zsh'
+[11.399s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/me597/ros2/lab4_ws/41/install/task_5/share/colcon-core/packages/task_5)
+[11.400s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/opencv_tests' for CMake module files
+[11.401s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/me597/ros2/lab4_ws/41/vision_opencv/opencv_tests' returned '0': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/opencv_tests/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/opencv_tests build --build-base /home/me597/ros2/lab4_ws/41/build/opencv_tests/build install --record /home/me597/ros2/lab4_ws/41/build/opencv_tests/install.log --install-scripts $base/lib/opencv_tests --single-version-externally-managed install_data --force
+[11.401s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/opencv_tests' for CMake config files
+[11.402s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/opencv_tests/lib'
+[11.402s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/opencv_tests/bin'
+[11.402s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/pkgconfig/opencv_tests.pc'
+[11.402s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages'
+[11.402s] Level 1:colcon.colcon_core.shell:create_environment_hook('opencv_tests', 'pythonpath')
+[11.402s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/opencv_tests/share/opencv_tests/hook/pythonpath.ps1'
+[11.403s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/me597/ros2/lab4_ws/41/install/opencv_tests/share/opencv_tests/hook/pythonpath.dsv'
+[11.403s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/opencv_tests/share/opencv_tests/hook/pythonpath.sh'
+[11.404s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/opencv_tests/bin'
+[11.404s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(opencv_tests)
+[11.404s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/opencv_tests/share/opencv_tests/package.ps1'
+[11.404s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/me597/ros2/lab4_ws/41/install/opencv_tests/share/opencv_tests/package.dsv'
+[11.405s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/opencv_tests/share/opencv_tests/package.sh'
+[11.405s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/opencv_tests/share/opencv_tests/package.bash'
+[11.406s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/opencv_tests/share/opencv_tests/package.zsh'
+[11.406s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/me597/ros2/lab4_ws/41/install/opencv_tests/share/colcon-core/packages/opencv_tests)
+[11.406s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[11.407s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[11.407s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[11.407s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[11.413s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[11.413s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[11.413s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[11.438s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[11.438s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/me597/ros2/lab4_ws/41/install/local_setup.ps1'
+[11.439s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/me597/ros2/lab4_ws/41/install/_local_setup_util_ps1.py'
+[11.441s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/me597/ros2/lab4_ws/41/install/setup.ps1'
+[11.443s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/me597/ros2/lab4_ws/41/install/local_setup.sh'
+[11.445s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/me597/ros2/lab4_ws/41/install/_local_setup_util_sh.py'
+[11.446s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/me597/ros2/lab4_ws/41/install/setup.sh'
+[11.447s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/me597/ros2/lab4_ws/41/install/local_setup.bash'
+[11.448s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/me597/ros2/lab4_ws/41/install/setup.bash'
+[11.449s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/me597/ros2/lab4_ws/41/install/local_setup.zsh'
+[11.450s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/me597/ros2/lab4_ws/41/install/setup.zsh'

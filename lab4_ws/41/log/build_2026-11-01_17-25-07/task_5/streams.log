@@ -1,0 +1,25 @@
+[0.637s] Invoking command in '/home/me597/ros2/lab4_ws/41/task_5': CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/lab4_ws/41/install/vision_opencv:/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/sim_ws/install/turtlebot3_gazebo LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:/home/me597/ros2/lab4_ws/41/install/image_geometry/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/task_5 build --build-base /home/me597/ros2/lab4_ws/41/build/task_5/build install --record /home/me597/ros2/lab4_ws/41/build/task_5/install.log --install-scripts $base/lib/task_5 --single-version-externally-managed install_data
+[0.806s] running egg_info
+[0.807s] writing ../build/task_5/task_5.egg-info/PKG-INFO
+[0.807s] writing dependency_links to ../build/task_5/task_5.egg-info/dependency_links.txt
+[0.807s] writing entry points to ../build/task_5/task_5.egg-info/entry_points.txt
+[0.807s] writing requirements to ../build/task_5/task_5.egg-info/requires.txt
+[0.807s] writing top-level names to ../build/task_5/task_5.egg-info/top_level.txt
+[0.809s] reading manifest file '../build/task_5/task_5.egg-info/SOURCES.txt'
+[0.809s] writing manifest file '../build/task_5/task_5.egg-info/SOURCES.txt'
+[0.810s] running build
+[0.810s] running build_py
+[0.810s] copying task_5/object_detector.py -> /home/me597/ros2/lab4_ws/41/build/task_5/build/lib/task_5
+[0.810s] running install
+[0.811s] running install_lib
+[0.811s] copying /home/me597/ros2/lab4_ws/41/build/task_5/build/lib/task_5/object_detector.py -> /home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages/task_5
+[0.811s] byte-compiling /home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages/task_5/object_detector.py to object_detector.cpython-310.pyc
+[0.813s] running install_data
+[0.813s] running install_egg_info
+[0.814s] removing '/home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages/task_5-0.0.0-py3.10.egg-info' (and everything under it)
+[0.814s] Copying ../build/task_5/task_5.egg-info to /home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages/task_5-0.0.0-py3.10.egg-info
+[0.815s] running install_scripts
+[0.830s] Installing image_publisher script to /home/me597/ros2/lab4_ws/41/install/task_5/lib/task_5
+[0.830s] Installing object_detector script to /home/me597/ros2/lab4_ws/41/install/task_5/lib/task_5
+[0.830s] writing list of installed files to '/home/me597/ros2/lab4_ws/41/build/task_5/install.log'
+[0.852s] Invoked command in '/home/me597/ros2/lab4_ws/41/task_5' returned '0': CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/lab4_ws/41/install/vision_opencv:/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/sim_ws/install/turtlebot3_gazebo LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:/home/me597/ros2/lab4_ws/41/install/image_geometry/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/task_5 build --build-base /home/me597/ros2/lab4_ws/41/build/task_5/build install --record /home/me597/ros2/lab4_ws/41/build/task_5/install.log --install-scripts $base/lib/task_5 --single-version-externally-managed install_data

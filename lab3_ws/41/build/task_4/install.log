@@ -5,6 +5,13 @@
 /home/me597/ros2/lab3_ws/41/install/task_4/share/ament_index/resource_index/packages/task_4
 /home/me597/ros2/lab3_ws/41/install/task_4/share/task_4/package.xml
 /home/me597/ros2/lab3_ws/41/install/task_4/share/task_4/launch/gen_sync_map_launch.py
+/home/me597/ros2/lab3_ws/41/install/task_4/share/task_4/launch/view_robot.launch.py
+/home/me597/ros2/lab3_ws/41/install/task_4/share/task_4/launch/turtlebot4_navigator.launch.py
+/home/me597/ros2/lab3_ws/41/install/task_4/share/task_4/rviz/robot.rviz
+/home/me597/ros2/lab3_ws/41/install/task_4/share/task_4/maps/sync_classroom_map.pgm
+/home/me597/ros2/lab3_ws/41/install/task_4/share/task_4/maps/classroom_map.yaml
+/home/me597/ros2/lab3_ws/41/install/task_4/share/task_4/maps/sync_classroom_map.yaml
+/home/me597/ros2/lab3_ws/41/install/task_4/share/task_4/maps/classroom_map.pgm
 /home/me597/ros2/lab3_ws/41/install/task_4/lib/python3.10/site-packages/task_4-0.0.0-py3.10.egg-info/top_level.txt
 /home/me597/ros2/lab3_ws/41/install/task_4/lib/python3.10/site-packages/task_4-0.0.0-py3.10.egg-info/requires.txt
 /home/me597/ros2/lab3_ws/41/install/task_4/lib/python3.10/site-packages/task_4-0.0.0-py3.10.egg-info/SOURCES.txt

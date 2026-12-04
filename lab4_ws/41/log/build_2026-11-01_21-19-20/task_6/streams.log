@@ -1,0 +1,24 @@
+[0.688s] Invoking command in '/home/me597/ros2/lab4_ws/41/build/task_6': CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/lab4_ws/41/install/vision_opencv:/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/sim_ws/install/turtlebot3_gazebo LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:/home/me597/ros2/lab4_ws/41/install/image_geometry/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_6/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_6/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/me597/ros2/lab4_ws/41/build/task_6/build --no-deps symlink_data
+[0.896s] running develop
+[1.002s] running egg_info
+[1.002s] creating task_6.egg-info
+[1.002s] writing task_6.egg-info/PKG-INFO
+[1.002s] writing dependency_links to task_6.egg-info/dependency_links.txt
+[1.002s] writing entry points to task_6.egg-info/entry_points.txt
+[1.002s] writing requirements to task_6.egg-info/requires.txt
+[1.003s] writing top-level names to task_6.egg-info/top_level.txt
+[1.003s] writing manifest file 'task_6.egg-info/SOURCES.txt'
+[1.004s] reading manifest file 'task_6.egg-info/SOURCES.txt'
+[1.004s] writing manifest file 'task_6.egg-info/SOURCES.txt'
+[1.005s] running build_ext
+[1.009s] Creating /home/me597/ros2/lab4_ws/41/install/task_6/lib/python3.10/site-packages/task-6.egg-link (link to .)
+[1.009s] Installing red_ball_tracker script to /home/me597/ros2/lab4_ws/41/install/task_6/lib/task_6
+[1.009s] 
+[1.009s] Installed /home/me597/ros2/lab4_ws/41/build/task_6
+[1.009s] running symlink_data
+[1.009s] creating /home/me597/ros2/lab4_ws/41/install/task_6/share/ament_index
+[1.009s] creating /home/me597/ros2/lab4_ws/41/install/task_6/share/ament_index/resource_index
+[1.009s] creating /home/me597/ros2/lab4_ws/41/install/task_6/share/ament_index/resource_index/packages
+[1.009s] symbolically linking /home/me597/ros2/lab4_ws/41/build/task_6/resource/task_6 -> /home/me597/ros2/lab4_ws/41/install/task_6/share/ament_index/resource_index/packages
+[1.009s] symbolically linking /home/me597/ros2/lab4_ws/41/build/task_6/package.xml -> /home/me597/ros2/lab4_ws/41/install/task_6/share/task_6
+[1.025s] Invoked command in '/home/me597/ros2/lab4_ws/41/build/task_6' returned '0': CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/lab4_ws/41/install/vision_opencv:/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/sim_ws/install/turtlebot3_gazebo LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:/home/me597/ros2/lab4_ws/41/install/image_geometry/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_6/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_6/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/me597/ros2/lab4_ws/41/build/task_6/build --no-deps symlink_data

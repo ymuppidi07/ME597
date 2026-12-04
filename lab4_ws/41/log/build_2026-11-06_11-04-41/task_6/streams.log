@@ -1,0 +1,19 @@
+[0.774s] Invoking command in '/home/me597/ros2/lab4_ws/41/build/task_6': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_6/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_6/lib/python3.10/site-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/me597/ros2/lab4_ws/41/build/task_6/build --no-deps symlink_data --force
+[0.982s] running develop
+[1.113s] running egg_info
+[1.113s] writing task_6.egg-info/PKG-INFO
+[1.113s] writing dependency_links to task_6.egg-info/dependency_links.txt
+[1.114s] writing entry points to task_6.egg-info/entry_points.txt
+[1.114s] writing requirements to task_6.egg-info/requires.txt
+[1.114s] writing top-level names to task_6.egg-info/top_level.txt
+[1.115s] reading manifest file 'task_6.egg-info/SOURCES.txt'
+[1.116s] writing manifest file 'task_6.egg-info/SOURCES.txt'
+[1.117s] running build_ext
+[1.117s] Creating /home/me597/ros2/lab4_ws/41/install/task_6/lib/python3.10/site-packages/task-6.egg-link (link to .)
+[1.117s] Installing red_ball_tracker script to /home/me597/ros2/lab4_ws/41/install/task_6/lib/task_6
+[1.118s] 
+[1.118s] Installed /home/me597/ros2/lab4_ws/41/build/task_6
+[1.118s] running symlink_data
+[1.118s] symbolically linking /home/me597/ros2/lab4_ws/41/build/task_6/resource/task_6 -> /home/me597/ros2/lab4_ws/41/install/task_6/share/ament_index/resource_index/packages
+[1.118s] symbolically linking /home/me597/ros2/lab4_ws/41/build/task_6/package.xml -> /home/me597/ros2/lab4_ws/41/install/task_6/share/task_6
+[1.139s] Invoked command in '/home/me597/ros2/lab4_ws/41/build/task_6' returned '0': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_6/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_6/lib/python3.10/site-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/me597/ros2/lab4_ws/41/build/task_6/build --no-deps symlink_data --force

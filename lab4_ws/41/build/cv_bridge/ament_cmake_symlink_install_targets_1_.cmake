@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/me597/ros2/lab4_ws/41/build/cv_bridge/src/libcv_bridge.so" "TARGETS" "cv_bridge" "RUNTIME_DESTINATION" "bin" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib")

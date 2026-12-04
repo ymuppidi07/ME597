@@ -1,0 +1,23 @@
+running develop
+/usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.
+  warnings.warn(
+running egg_info
+creating task_5.egg-info
+writing task_5.egg-info/PKG-INFO
+writing dependency_links to task_5.egg-info/dependency_links.txt
+writing entry points to task_5.egg-info/entry_points.txt
+writing requirements to task_5.egg-info/requires.txt
+writing top-level names to task_5.egg-info/top_level.txt
+writing manifest file 'task_5.egg-info/SOURCES.txt'
+reading manifest file 'task_5.egg-info/SOURCES.txt'
+writing manifest file 'task_5.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages/task-5.egg-link (link to .)
+
+Installed /home/me597/ros2/lab4_ws/41/build/task_5
+running symlink_data
+creating /home/me597/ros2/lab4_ws/41/install/task_5/share/ament_index
+creating /home/me597/ros2/lab4_ws/41/install/task_5/share/ament_index/resource_index
+creating /home/me597/ros2/lab4_ws/41/install/task_5/share/ament_index/resource_index/packages
+symbolically linking /home/me597/ros2/lab4_ws/41/build/task_5/resource/task_5 -> /home/me597/ros2/lab4_ws/41/install/task_5/share/ament_index/resource_index/packages
+symbolically linking /home/me597/ros2/lab4_ws/41/build/task_5/package.xml -> /home/me597/ros2/lab4_ws/41/install/task_5/share/task_5

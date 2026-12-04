@@ -1,0 +1,44 @@
+[0.689s] Invoking command in '/home/me597/ros2/lab4_ws/41/build/opencv_tests': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/opencv_tests/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/me597/ros2/lab4_ws/41/build/opencv_tests/build
+[0.868s] running develop
+[0.979s] Removing /home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages/opencv-tests.egg-link (link to .)
+[0.996s] Invoked command in '/home/me597/ros2/lab4_ws/41/build/opencv_tests' returned '0': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/opencv_tests/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/me597/ros2/lab4_ws/41/build/opencv_tests/build
+[0.998s] Invoking command in '/home/me597/ros2/lab4_ws/41/vision_opencv/opencv_tests': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/opencv_tests/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/opencv_tests build --build-base /home/me597/ros2/lab4_ws/41/build/opencv_tests/build install --record /home/me597/ros2/lab4_ws/41/build/opencv_tests/install.log --install-scripts $base/lib/opencv_tests --single-version-externally-managed install_data --force
+[1.168s] running egg_info
+[1.168s] writing ../../build/opencv_tests/opencv_tests.egg-info/PKG-INFO
+[1.169s] writing dependency_links to ../../build/opencv_tests/opencv_tests.egg-info/dependency_links.txt
+[1.169s] writing entry points to ../../build/opencv_tests/opencv_tests.egg-info/entry_points.txt
+[1.170s] writing requirements to ../../build/opencv_tests/opencv_tests.egg-info/requires.txt
+[1.170s] writing top-level names to ../../build/opencv_tests/opencv_tests.egg-info/top_level.txt
+[1.171s] reading manifest file '../../build/opencv_tests/opencv_tests.egg-info/SOURCES.txt'
+[1.182s] writing manifest file '../../build/opencv_tests/opencv_tests.egg-info/SOURCES.txt'
+[1.182s] running build
+[1.183s] running build_py
+[1.183s] creating /home/me597/ros2/lab4_ws/41/build/opencv_tests/build
+[1.183s] creating /home/me597/ros2/lab4_ws/41/build/opencv_tests/build/lib
+[1.183s] creating /home/me597/ros2/lab4_ws/41/build/opencv_tests/build/lib/opencv_tests
+[1.183s] copying opencv_tests/broadcast.py -> /home/me597/ros2/lab4_ws/41/build/opencv_tests/build/lib/opencv_tests
+[1.184s] copying opencv_tests/rosfacedetect.py -> /home/me597/ros2/lab4_ws/41/build/opencv_tests/build/lib/opencv_tests
+[1.184s] copying opencv_tests/__init__.py -> /home/me597/ros2/lab4_ws/41/build/opencv_tests/build/lib/opencv_tests
+[1.184s] copying opencv_tests/source.py -> /home/me597/ros2/lab4_ws/41/build/opencv_tests/build/lib/opencv_tests
+[1.184s] running install
+[1.184s] running install_lib
+[1.185s] creating /home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages/opencv_tests
+[1.185s] copying /home/me597/ros2/lab4_ws/41/build/opencv_tests/build/lib/opencv_tests/broadcast.py -> /home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages/opencv_tests
+[1.185s] copying /home/me597/ros2/lab4_ws/41/build/opencv_tests/build/lib/opencv_tests/rosfacedetect.py -> /home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages/opencv_tests
+[1.185s] copying /home/me597/ros2/lab4_ws/41/build/opencv_tests/build/lib/opencv_tests/__init__.py -> /home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages/opencv_tests
+[1.185s] copying /home/me597/ros2/lab4_ws/41/build/opencv_tests/build/lib/opencv_tests/source.py -> /home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages/opencv_tests
+[1.185s] byte-compiling /home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages/opencv_tests/broadcast.py to broadcast.cpython-310.pyc
+[1.186s] byte-compiling /home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages/opencv_tests/rosfacedetect.py to rosfacedetect.cpython-310.pyc
+[1.187s] byte-compiling /home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages/opencv_tests/__init__.py to __init__.cpython-310.pyc
+[1.187s] byte-compiling /home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages/opencv_tests/source.py to source.cpython-310.pyc
+[1.187s] running install_data
+[1.187s] copying resource/opencv_tests -> /home/me597/ros2/lab4_ws/41/install/opencv_tests/share/ament_index/resource_index/packages
+[1.187s] copying package.xml -> /home/me597/ros2/lab4_ws/41/install/opencv_tests/share/opencv_tests
+[1.187s] running install_egg_info
+[1.188s] Copying ../../build/opencv_tests/opencv_tests.egg-info to /home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages/opencv_tests-3.2.1-py3.10.egg-info
+[1.190s] running install_scripts
+[1.204s] Installing broadcast script to /home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/opencv_tests
+[1.205s] Installing rosfacedetect script to /home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/opencv_tests
+[1.205s] Installing source script to /home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/opencv_tests
+[1.205s] writing list of installed files to '/home/me597/ros2/lab4_ws/41/build/opencv_tests/install.log'
+[1.228s] Invoked command in '/home/me597/ros2/lab4_ws/41/vision_opencv/opencv_tests' returned '0': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/opencv_tests/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/opencv_tests/lib/python3.10/site-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/opencv_tests build --build-base /home/me597/ros2/lab4_ws/41/build/opencv_tests/build install --record /home/me597/ros2/lab4_ws/41/build/opencv_tests/install.log --install-scripts $base/lib/opencv_tests --single-version-externally-managed install_data --force

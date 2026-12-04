@@ -1,0 +1,24 @@
+[0.679s] Invoking command in '/home/me597/ros2/lab4_ws/41/task_5': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/task_5 build --build-base /home/me597/ros2/lab4_ws/41/build/task_5/build install --record /home/me597/ros2/lab4_ws/41/build/task_5/install.log --install-scripts $base/lib/task_5 --single-version-externally-managed install_data
+[0.822s] running egg_info
+[0.822s] writing ../build/task_5/task_5.egg-info/PKG-INFO
+[0.822s] writing dependency_links to ../build/task_5/task_5.egg-info/dependency_links.txt
+[0.823s] writing entry points to ../build/task_5/task_5.egg-info/entry_points.txt
+[0.823s] writing requirements to ../build/task_5/task_5.egg-info/requires.txt
+[0.823s] writing top-level names to ../build/task_5/task_5.egg-info/top_level.txt
+[0.824s] reading manifest file '../build/task_5/task_5.egg-info/SOURCES.txt'
+[0.825s] writing manifest file '../build/task_5/task_5.egg-info/SOURCES.txt'
+[0.825s] running build
+[0.825s] running build_py
+[0.825s] running install
+[0.825s] running install_lib
+[0.826s] running install_data
+[0.826s] creating /home/me597/ros2/lab4_ws/41/install/task_5/share/task_5/resource
+[0.826s] copying resource/lab4_video.avi -> /home/me597/ros2/lab4_ws/41/install/task_5/share/task_5/resource
+[0.830s] running install_egg_info
+[0.831s] removing '/home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages/task_5-0.0.0-py3.10.egg-info' (and everything under it)
+[0.831s] Copying ../build/task_5/task_5.egg-info to /home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages/task_5-0.0.0-py3.10.egg-info
+[0.832s] running install_scripts
+[0.844s] Installing image_publisher script to /home/me597/ros2/lab4_ws/41/install/task_5/lib/task_5
+[0.844s] Installing object_detector script to /home/me597/ros2/lab4_ws/41/install/task_5/lib/task_5
+[0.844s] writing list of installed files to '/home/me597/ros2/lab4_ws/41/build/task_5/install.log'
+[0.869s] Invoked command in '/home/me597/ros2/lab4_ws/41/task_5' returned '0': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/task_5 build --build-base /home/me597/ros2/lab4_ws/41/build/task_5/build install --record /home/me597/ros2/lab4_ws/41/build/task_5/install.log --install-scripts $base/lib/task_5 --single-version-externally-managed install_data

@@ -1,0 +1,191 @@
+[0.144s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--packages-select', 'task_6']
+[0.144s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['task_6'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x742d81861c90>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x742d81861690>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x742d81861690>>, mixin_verb=('build',))
+[0.439s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.439s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.439s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.439s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.439s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.439s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.439s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/me597/ros2/lab4_ws/41'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(task_5) by extensions ['ignore', 'ignore_ament_install']
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(task_5) by extension 'ignore'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(task_5) by extension 'ignore_ament_install'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(task_5) by extensions ['colcon_pkg']
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(task_5) by extension 'colcon_pkg'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(task_5) by extensions ['colcon_meta']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(task_5) by extension 'colcon_meta'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(task_5) by extensions ['ros']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(task_5) by extension 'ros'
+[0.453s] DEBUG:colcon.colcon_core.package_identification:Package 'task_5' with type 'ros.ament_python' and name 'task_5'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(task_6) by extensions ['ignore', 'ignore_ament_install']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(task_6) by extension 'ignore'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(task_6) by extension 'ignore_ament_install'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(task_6) by extensions ['colcon_pkg']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(task_6) by extension 'colcon_pkg'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(task_6) by extensions ['colcon_meta']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(task_6) by extension 'colcon_meta'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(task_6) by extensions ['ros']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(task_6) by extension 'ros'
+[0.454s] DEBUG:colcon.colcon_core.package_identification:Package 'task_6' with type 'ros.ament_python' and name 'task_6'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extensions ['ignore', 'ignore_ament_install']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extension 'ignore'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extension 'ignore_ament_install'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extensions ['colcon_pkg']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extension 'colcon_pkg'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extensions ['colcon_meta']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extension 'colcon_meta'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extensions ['ros']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extension 'ros'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extensions ['cmake', 'python']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extension 'cmake'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extension 'python'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extensions ['python_setup_py']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv) by extension 'python_setup_py'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/cv_bridge) by extensions ['ignore', 'ignore_ament_install']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/cv_bridge) by extension 'ignore'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/cv_bridge) by extension 'ignore_ament_install'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/cv_bridge) by extensions ['colcon_pkg']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/cv_bridge) by extension 'colcon_pkg'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/cv_bridge) by extensions ['colcon_meta']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/cv_bridge) by extension 'colcon_meta'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/cv_bridge) by extensions ['ros']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/cv_bridge) by extension 'ros'
+[0.456s] DEBUG:colcon.colcon_core.package_identification:Package 'vision_opencv/cv_bridge' with type 'ros.ament_cmake' and name 'cv_bridge'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/image_geometry) by extensions ['ignore', 'ignore_ament_install']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/image_geometry) by extension 'ignore'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/image_geometry) by extension 'ignore_ament_install'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/image_geometry) by extensions ['colcon_pkg']
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/image_geometry) by extension 'colcon_pkg'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/image_geometry) by extensions ['colcon_meta']
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/image_geometry) by extension 'colcon_meta'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/image_geometry) by extensions ['ros']
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/image_geometry) by extension 'ros'
+[0.457s] DEBUG:colcon.colcon_core.package_identification:Package 'vision_opencv/image_geometry' with type 'ros.ament_cmake' and name 'image_geometry'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/opencv_tests) by extensions ['ignore', 'ignore_ament_install']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/opencv_tests) by extension 'ignore'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/opencv_tests) by extension 'ignore_ament_install'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/opencv_tests) by extensions ['colcon_pkg']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/opencv_tests) by extension 'colcon_pkg'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/opencv_tests) by extensions ['colcon_meta']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/opencv_tests) by extension 'colcon_meta'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/opencv_tests) by extensions ['ros']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/opencv_tests) by extension 'ros'
+[0.458s] DEBUG:colcon.colcon_core.package_identification:Package 'vision_opencv/opencv_tests' with type 'ros.ament_python' and name 'opencv_tests'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/vision_opencv) by extensions ['ignore', 'ignore_ament_install']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/vision_opencv) by extension 'ignore'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/vision_opencv) by extension 'ignore_ament_install'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/vision_opencv) by extensions ['colcon_pkg']
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/vision_opencv) by extension 'colcon_pkg'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/vision_opencv) by extensions ['colcon_meta']
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/vision_opencv) by extension 'colcon_meta'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/vision_opencv) by extensions ['ros']
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(vision_opencv/vision_opencv) by extension 'ros'
+[0.459s] DEBUG:colcon.colcon_core.package_identification:Package 'vision_opencv/vision_opencv' with type 'ros.ament_cmake' and name 'vision_opencv'
+[0.459s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.459s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.460s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.460s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.460s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.494s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'cv_bridge' in 'vision_opencv/cv_bridge'
+[0.495s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'image_geometry' in 'vision_opencv/image_geometry'
+[0.495s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'opencv_tests' in 'vision_opencv/opencv_tests'
+[0.495s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'task_5' in 'task_5'
+[0.495s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'vision_opencv' in 'vision_opencv/vision_opencv'
+[0.496s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.496s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.500s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/me597/ros2/sim_ws/install
+[0.501s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 338 installed packages in /opt/ros/humble
+[0.502s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.537s] Level 5:colcon.colcon_core.verb:set package 'task_6' build argument 'cmake_args' from command line to 'None'
+[0.537s] Level 5:colcon.colcon_core.verb:set package 'task_6' build argument 'cmake_target' from command line to 'None'
+[0.537s] Level 5:colcon.colcon_core.verb:set package 'task_6' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.537s] Level 5:colcon.colcon_core.verb:set package 'task_6' build argument 'cmake_clean_cache' from command line to 'False'
+[0.537s] Level 5:colcon.colcon_core.verb:set package 'task_6' build argument 'cmake_clean_first' from command line to 'False'
+[0.537s] Level 5:colcon.colcon_core.verb:set package 'task_6' build argument 'cmake_force_configure' from command line to 'False'
+[0.537s] Level 5:colcon.colcon_core.verb:set package 'task_6' build argument 'ament_cmake_args' from command line to 'None'
+[0.537s] Level 5:colcon.colcon_core.verb:set package 'task_6' build argument 'catkin_cmake_args' from command line to 'None'
+[0.537s] Level 5:colcon.colcon_core.verb:set package 'task_6' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.537s] DEBUG:colcon.colcon_core.verb:Building package 'task_6' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/me597/ros2/lab4_ws/41/build/task_6', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/me597/ros2/lab4_ws/41/install/task_6', 'merge_install': False, 'path': '/home/me597/ros2/lab4_ws/41/task_6', 'symlink_install': True, 'test_result_base': None}
+[0.537s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.538s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.538s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/me597/ros2/lab4_ws/41/task_6' with build type 'ament_python'
+[0.538s] Level 1:colcon.colcon_core.shell:create_environment_hook('task_6', 'ament_prefix_path')
+[0.543s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.544s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/task_6/share/task_6/hook/ament_prefix_path.ps1'
+[0.545s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/me597/ros2/lab4_ws/41/install/task_6/share/task_6/hook/ament_prefix_path.dsv'
+[0.546s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/task_6/share/task_6/hook/ament_prefix_path.sh'
+[0.547s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.547s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.748s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/me597/ros2/lab4_ws/41/task_6'
+[0.748s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.748s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.062s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: upload, bdist_wheel, build_py, develop, build_scripts, build, install_scripts, symlink_data, sdist, install_data, register, bdist_rpm, install_lib, easy_install, bdist, upload_docs, bdist_dumb, egg_info, check, setopt, build_ext, rotate, build_clib, saveopts, test, alias, dist_info, install_egg_info, clean, install_headers, install, bdist_egg
+[1.301s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --upgrade, --help, --prefix, --zip-ok, --optimize, --site-dirs, --build-directory, --verbose, --multi-version, --editable, --quiet, --allow-hosts, --no-user-cfg, --index-url, --uninstall, --always-unzip, --user, --install-dir, --local-snapshots-ok, --find-links, --dry-run, --no-find-links, --always-copy, --install-layout, --exclude-scripts, --no-deps, --record, --version, --script-dir, --force-installation-into-system-dir, --egg-path
+[1.305s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/me597/ros2/lab4_ws/41/install/task_6/share/ament_index/resource_index/packages/task_6
+[1.305s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/me597/ros2/lab4_ws/41/install/task_6/share/task_6/package.xml
+[1.305s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/me597/ros2/lab4_ws/41/install/task_6/lib/task_6/red_ball_tracker
+[1.312s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/me597/ros2/lab4_ws/41/build/task_6': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_6/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_6/lib/python3.10/site-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/me597/ros2/lab4_ws/41/build/task_6/build --no-deps symlink_data --force
+[1.676s] Level 1:colcon.colcon_core.shell:create_environment_hook('task_6', 'pythonpath_develop')
+[1.677s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/build/task_6/share/task_6/hook/pythonpath_develop.ps1'
+[1.677s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/me597/ros2/lab4_ws/41/build/task_6' returned '0': AMENT_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_6/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_6/lib/python3.10/site-packages:/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/me597/ros2/lab4_ws/41/build/task_6/build --no-deps symlink_data --force
+[1.678s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/me597/ros2/lab4_ws/41/build/task_6/share/task_6/hook/pythonpath_develop.dsv'
+[1.678s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/build/task_6/share/task_6/hook/pythonpath_develop.sh'
+[1.688s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/task_6' for CMake module files
+[1.689s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/task_6' for CMake config files
+[1.689s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/task_6/lib'
+[1.689s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/task_6/bin'
+[1.689s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/task_6/lib/pkgconfig/task_6.pc'
+[1.690s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/task_6/lib/python3.10/site-packages'
+[1.690s] Level 1:colcon.colcon_core.shell:create_environment_hook('task_6', 'pythonpath')
+[1.690s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/task_6/share/task_6/hook/pythonpath.ps1'
+[1.691s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/me597/ros2/lab4_ws/41/install/task_6/share/task_6/hook/pythonpath.dsv'
+[1.691s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/me597/ros2/lab4_ws/41/install/task_6/share/task_6/hook/pythonpath.sh'
+[1.692s] Level 1:colcon.colcon_core.environment:checking '/home/me597/ros2/lab4_ws/41/install/task_6/bin'
+[1.692s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(task_6)
+[1.692s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/task_6/share/task_6/package.ps1'
+[1.693s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/me597/ros2/lab4_ws/41/install/task_6/share/task_6/package.dsv'
+[1.696s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/task_6/share/task_6/package.sh'
+[1.697s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/task_6/share/task_6/package.bash'
+[1.698s] INFO:colcon.colcon_core.shell:Creating package script '/home/me597/ros2/lab4_ws/41/install/task_6/share/task_6/package.zsh'
+[1.699s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/me597/ros2/lab4_ws/41/install/task_6/share/colcon-core/packages/task_6)
+[1.700s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.700s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.700s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.700s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.706s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.706s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.706s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.728s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.729s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/me597/ros2/lab4_ws/41/install/local_setup.ps1'
+[1.731s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/me597/ros2/lab4_ws/41/install/_local_setup_util_ps1.py'
+[1.734s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/me597/ros2/lab4_ws/41/install/setup.ps1'
+[1.736s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/me597/ros2/lab4_ws/41/install/local_setup.sh'
+[1.740s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/me597/ros2/lab4_ws/41/install/_local_setup_util_sh.py'
+[1.740s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/me597/ros2/lab4_ws/41/install/setup.sh'
+[1.743s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/me597/ros2/lab4_ws/41/install/local_setup.bash'
+[1.744s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/me597/ros2/lab4_ws/41/install/setup.bash'
+[1.746s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/me597/ros2/lab4_ws/41/install/local_setup.zsh'
+[1.747s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/me597/ros2/lab4_ws/41/install/setup.zsh'

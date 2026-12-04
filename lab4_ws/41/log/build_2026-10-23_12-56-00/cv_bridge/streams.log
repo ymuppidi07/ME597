@@ -1,0 +1,116 @@
+[0.023s] Invoking command in '/home/me597/ros2/lab4_ws/41/build/cv_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake /home/me597/ros2/lab4_ws/41/vision_opencv/cv_bridge -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/me597/ros2/lab4_ws/41/install/cv_bridge
+[0.163s] -- The C compiler identification is GNU 11.4.0
+[0.259s] -- The CXX compiler identification is GNU 11.4.0
+[0.272s] -- Detecting C compiler ABI info
+[0.333s] -- Detecting C compiler ABI info - done
+[0.337s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.338s] -- Detecting C compile features
+[0.339s] -- Detecting C compile features - done
+[0.342s] -- Detecting CXX compiler ABI info
+[0.406s] -- Detecting CXX compiler ABI info - done
+[0.412s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.412s] -- Detecting CXX compile features
+[0.412s] -- Detecting CXX compile features - done
+[0.414s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.534s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.589s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.915s] -- Found Python3: /usr/include/python3.10 (found version "3.10.12") found components: Development NumPy Interpreter Development.Module Development.Embed 
+[0.930s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: python310 
+[0.931s] -- Found rcpputils: 2.4.3 (/opt/ros/humble/share/rcpputils/cmake)
+[0.939s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.955s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.959s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.965s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.973s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.982s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.090s] -- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+[1.151s] -- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+[1.152s] -- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+[1.217s] -- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+[1.217s] -- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+[1.297s] -- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+[1.303s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.392s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[1.395s] -- Looking for pthread.h
+[1.466s] -- Looking for pthread.h - found
+[1.466s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.535s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.536s] -- Found Threads: TRUE  
+[2.276s] -- Configuring done
+[2.292s] -- Generating done
+[2.294s] -- Build files have been written to: /home/me597/ros2/lab4_ws/41/build/cv_bridge
+[2.301s] Invoked command in '/home/me597/ros2/lab4_ws/41/build/cv_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake /home/me597/ros2/lab4_ws/41/vision_opencv/cv_bridge -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/me597/ros2/lab4_ws/41/install/cv_bridge
+[2.301s] Invoking command in '/home/me597/ros2/lab4_ws/41/build/cv_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake --build /home/me597/ros2/lab4_ws/41/build/cv_bridge -- -j8 -l8
+[2.342s] [  6%] [32mBuilding CXX object src/CMakeFiles/cv_bridge.dir/cv_bridge.cpp.o[0m
+[2.342s] [ 12%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[2.342s] [ 18%] [32mBuilding CXX object src/CMakeFiles/cv_bridge.dir/rgb_colors.cpp.o[0m
+[2.345s] [ 25%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[2.353s] [ 25%] Built target ament_cmake_python_symlink_cv_bridge
+[2.544s] running egg_info
+[2.544s] creating cv_bridge.egg-info
+[2.544s] writing cv_bridge.egg-info/PKG-INFO
+[2.544s] writing dependency_links to cv_bridge.egg-info/dependency_links.txt
+[2.544s] writing top-level names to cv_bridge.egg-info/top_level.txt
+[2.544s] writing manifest file 'cv_bridge.egg-info/SOURCES.txt'
+[2.544s] reading manifest file 'cv_bridge.egg-info/SOURCES.txt'
+[2.544s] writing manifest file 'cv_bridge.egg-info/SOURCES.txt'
+[2.568s] [ 25%] Built target ament_cmake_python_build_cv_bridge_egg
+[2.799s] [ 31%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[2.832s] [ 31%] Built target gtest_main
+[4.294s] [ 37%] [32m[1mLinking CXX static library libgtest.a[0m
+[4.347s] [ 37%] Built target gtest
+[4.968s] [ 43%] [32m[1mLinking CXX shared library libcv_bridge.so[0m
+[5.077s] [ 43%] Built target cv_bridge
+[5.095s] [ 50%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/test_endian.cpp.o[0m
+[5.096s] [ 56%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/utest.cpp.o[0m
+[5.096s] [ 62%] [32mBuilding CXX object src/CMakeFiles/cv_bridge_boost.dir/module.cpp.o[0m
+[5.096s] [ 68%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/utest2.cpp.o[0m
+[5.098s] [ 75%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/test_compression.cpp.o[0m
+[5.105s] [ 81%] [32mBuilding CXX object src/CMakeFiles/cv_bridge_boost.dir/module_opencv3.cpp.o[0m
+[5.105s] [ 87%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/test_rgb_colors.cpp.o[0m
+[6.495s] [ 93%] [32m[1mLinking CXX executable cv_bridge-utest[0m
+[6.856s] [ 93%] Built target cv_bridge-utest
+[7.552s] [100%] [32m[1mLinking CXX shared module boost/cv_bridge_boost.so[0m
+[7.638s] [100%] Built target cv_bridge_boost
+[7.646s] Invoked command in '/home/me597/ros2/lab4_ws/41/build/cv_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake --build /home/me597/ros2/lab4_ws/41/build/cv_bridge -- -j8 -l8
+[7.677s] Invoking command in '/home/me597/ros2/lab4_ws/41/build/cv_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake --install /home/me597/ros2/lab4_ws/41/build/cv_bridge
+[7.682s] -- Install configuration: ""
+[7.682s] -- Execute custom install script
+[7.682s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/environment/pythonpath.sh
+[7.688s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/environment/pythonpath.dsv
+[7.695s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge-3.2.1-py3.10.egg-info/PKG-INFO
+[7.700s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge-3.2.1-py3.10.egg-info/SOURCES.txt
+[7.706s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge-3.2.1-py3.10.egg-info/dependency_links.txt
+[7.712s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge-3.2.1-py3.10.egg-info/top_level.txt
+[7.718s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge/__init__.py
+[7.724s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge/core.py
+[7.729s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/include/cv_bridge/cv_bridge/cv_bridge_export.h
+[7.735s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge/boost//cv_bridge_boost.so
+[7.741s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/include/cv_bridge/cv_bridge/cv_bridge.h
+[7.747s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/include/cv_bridge/cv_bridge/rgb_colors.h
+[7.753s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/lib/libcv_bridge.so
+[7.759s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/ament_index/resource_index/package_run_dependencies/cv_bridge
+[7.765s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/ament_index/resource_index/parent_prefix_path/cv_bridge
+[7.771s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/environment/ament_prefix_path.sh
+[7.777s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/environment/ament_prefix_path.dsv
+[7.783s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/environment/path.sh
+[7.789s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/environment/path.dsv
+[7.794s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/local_setup.bash
+[7.800s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/local_setup.sh
+[7.806s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/local_setup.zsh
+[7.812s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/local_setup.dsv
+[7.818s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/package.dsv
+[7.824s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/ament_index/resource_index/packages/cv_bridge
+[7.830s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/cmake/cv_bridge-extras.cmake
+[7.836s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/cmake/ament_cmake_export_dependencies-extras.cmake
+[7.842s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/cmake/ament_cmake_export_targets-extras.cmake
+[7.848s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/cmake/cv_bridgeConfig.cmake
+[7.854s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/cmake/cv_bridgeConfig-version.cmake
+[7.859s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/package.xml
+[7.888s] Listing '/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge'...
+[7.888s] Compiling '/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge/__init__.py'...
+[7.888s] Listing '/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge/boost'...
+[7.888s] Compiling '/home/me597/ros2/lab4_ws/41/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge/core.py'...
+[7.891s] -- Installing: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/cmake/export_cv_bridgeExport.cmake
+[7.891s] -- Installing: /home/me597/ros2/lab4_ws/41/install/cv_bridge/share/cv_bridge/cmake/export_cv_bridgeExport-noconfig.cmake
+[7.892s] Invoked command in '/home/me597/ros2/lab4_ws/41/build/cv_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake --install /home/me597/ros2/lab4_ws/41/build/cv_bridge

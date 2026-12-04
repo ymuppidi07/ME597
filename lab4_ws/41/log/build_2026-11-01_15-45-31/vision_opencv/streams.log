@@ -1,0 +1,21 @@
+[0.353s] Invoking command in '/home/me597/ros2/lab4_ws/41/build/vision_opencv': CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/lab4_ws/41/install/vision_opencv:/home/me597/ros2/sim_ws/install/turtlebot3_gazebo:/home/me597/ros2/lab4_ws/41/install/task_5:/home/me597/ros2/lab4_ws/41/install/opencv_tests:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake --build /home/me597/ros2/lab4_ws/41/build/vision_opencv -- -j8 -l8
+[0.386s] Invoked command in '/home/me597/ros2/lab4_ws/41/build/vision_opencv' returned '0': CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/lab4_ws/41/install/vision_opencv:/home/me597/ros2/sim_ws/install/turtlebot3_gazebo:/home/me597/ros2/lab4_ws/41/install/task_5:/home/me597/ros2/lab4_ws/41/install/opencv_tests:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake --build /home/me597/ros2/lab4_ws/41/build/vision_opencv -- -j8 -l8
+[0.387s] Invoking command in '/home/me597/ros2/lab4_ws/41/build/vision_opencv': CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/lab4_ws/41/install/vision_opencv:/home/me597/ros2/sim_ws/install/turtlebot3_gazebo:/home/me597/ros2/lab4_ws/41/install/task_5:/home/me597/ros2/lab4_ws/41/install/opencv_tests:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake --install /home/me597/ros2/lab4_ws/41/build/vision_opencv
+[0.391s] -- Install configuration: ""
+[0.392s] -- Execute custom install script
+[0.392s] -- Up-to-date symlink: /home/me597/ros2/lab4_ws/41/install/vision_opencv/share/ament_index/resource_index/package_run_dependencies/vision_opencv
+[0.392s] -- Up-to-date symlink: /home/me597/ros2/lab4_ws/41/install/vision_opencv/share/ament_index/resource_index/parent_prefix_path/vision_opencv
+[0.392s] -- Up-to-date symlink: /home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/environment/ament_prefix_path.sh
+[0.392s] -- Up-to-date symlink: /home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/environment/ament_prefix_path.dsv
+[0.393s] -- Up-to-date symlink: /home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/environment/path.sh
+[0.393s] -- Up-to-date symlink: /home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/environment/path.dsv
+[0.393s] -- Up-to-date symlink: /home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/local_setup.bash
+[0.393s] -- Up-to-date symlink: /home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/local_setup.sh
+[0.393s] -- Up-to-date symlink: /home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/local_setup.zsh
+[0.393s] -- Up-to-date symlink: /home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/local_setup.dsv
+[0.393s] -- Symlinking: /home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/package.dsv
+[0.401s] -- Up-to-date symlink: /home/me597/ros2/lab4_ws/41/install/vision_opencv/share/ament_index/resource_index/packages/vision_opencv
+[0.402s] -- Up-to-date symlink: /home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/cmake/vision_opencvConfig.cmake
+[0.402s] -- Up-to-date symlink: /home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/cmake/vision_opencvConfig-version.cmake
+[0.402s] -- Up-to-date symlink: /home/me597/ros2/lab4_ws/41/install/vision_opencv/share/vision_opencv/package.xml
+[0.405s] Invoked command in '/home/me597/ros2/lab4_ws/41/build/vision_opencv' returned '0': CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/lab4_ws/41/install/vision_opencv:/home/me597/ros2/sim_ws/install/turtlebot3_gazebo:/home/me597/ros2/lab4_ws/41/install/task_5:/home/me597/ros2/lab4_ws/41/install/opencv_tests:/home/me597/ros2/sim_ws/install/sim_utils:/opt/ros/humble /usr/bin/cmake --install /home/me597/ros2/lab4_ws/41/build/vision_opencv

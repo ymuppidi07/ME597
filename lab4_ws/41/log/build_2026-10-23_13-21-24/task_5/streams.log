@@ -1,0 +1,25 @@
+[0.382s] Invoking command in '/home/me597/ros2/lab4_ws/41/build/task_5': CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/lab4_ws/41/install/vision_opencv:/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/sim_ws/install/turtlebot3_gazebo LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:/home/me597/ros2/lab4_ws/41/install/image_geometry/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/me597/ros2/lab4_ws/41/build/task_5/build --no-deps symlink_data
+[0.562s] running develop
+[0.562s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.
+[0.562s]   warnings.warn(
+[0.661s] running egg_info
+[0.661s] creating task_5.egg-info
+[0.662s] writing task_5.egg-info/PKG-INFO
+[0.662s] writing dependency_links to task_5.egg-info/dependency_links.txt
+[0.662s] writing entry points to task_5.egg-info/entry_points.txt
+[0.662s] writing requirements to task_5.egg-info/requires.txt
+[0.662s] writing top-level names to task_5.egg-info/top_level.txt
+[0.662s] writing manifest file 'task_5.egg-info/SOURCES.txt'
+[0.663s] reading manifest file 'task_5.egg-info/SOURCES.txt'
+[0.664s] writing manifest file 'task_5.egg-info/SOURCES.txt'
+[0.665s] running build_ext
+[0.665s] Creating /home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages/task-5.egg-link (link to .)
+[0.666s] 
+[0.666s] Installed /home/me597/ros2/lab4_ws/41/build/task_5
+[0.666s] running symlink_data
+[0.666s] creating /home/me597/ros2/lab4_ws/41/install/task_5/share/ament_index
+[0.666s] creating /home/me597/ros2/lab4_ws/41/install/task_5/share/ament_index/resource_index
+[0.666s] creating /home/me597/ros2/lab4_ws/41/install/task_5/share/ament_index/resource_index/packages
+[0.666s] symbolically linking /home/me597/ros2/lab4_ws/41/build/task_5/resource/task_5 -> /home/me597/ros2/lab4_ws/41/install/task_5/share/ament_index/resource_index/packages
+[0.666s] symbolically linking /home/me597/ros2/lab4_ws/41/build/task_5/package.xml -> /home/me597/ros2/lab4_ws/41/install/task_5/share/task_5
+[0.681s] Invoked command in '/home/me597/ros2/lab4_ws/41/build/task_5' returned '0': CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/lab4_ws/41/install/vision_opencv:/home/me597/ros2/lab4_ws/41/install/image_geometry:/home/me597/ros2/sim_ws/install/turtlebot3_gazebo LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:/home/me597/ros2/lab4_ws/41/install/image_geometry/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/me597/ros2/lab4_ws/41/build/task_5/build --no-deps symlink_data

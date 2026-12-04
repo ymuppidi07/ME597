@@ -1,0 +1,38 @@
+[0.708s] Invoking command in '/home/me597/ros2/lab4_ws/41/build/task_5': CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/lab4_ws/41/install/vision_opencv:/home/me597/ros2/lab4_ws/41/install/image_geometry LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:/home/me597/ros2/lab4_ws/41/install/image_geometry/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/me597/ros2/lab4_ws/41/build/task_5/build
+[0.864s] running develop
+[0.960s] Removing /home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages/task-5.egg-link (link to .)
+[0.976s] Invoked command in '/home/me597/ros2/lab4_ws/41/build/task_5' returned '0': CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/lab4_ws/41/install/vision_opencv:/home/me597/ros2/lab4_ws/41/install/image_geometry LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:/home/me597/ros2/lab4_ws/41/install/image_geometry/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/me597/ros2/lab4_ws/41/build/task_5/build
+[0.978s] Invoking command in '/home/me597/ros2/lab4_ws/41/task_5': CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/lab4_ws/41/install/vision_opencv:/home/me597/ros2/lab4_ws/41/install/image_geometry LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:/home/me597/ros2/lab4_ws/41/install/image_geometry/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/task_5 build --build-base /home/me597/ros2/lab4_ws/41/build/task_5/build install --record /home/me597/ros2/lab4_ws/41/build/task_5/install.log --install-scripts $base/lib/task_5 --single-version-externally-managed install_data --force
+[1.125s] running egg_info
+[1.126s] writing ../build/task_5/task_5.egg-info/PKG-INFO
+[1.126s] writing dependency_links to ../build/task_5/task_5.egg-info/dependency_links.txt
+[1.126s] writing entry points to ../build/task_5/task_5.egg-info/entry_points.txt
+[1.127s] writing requirements to ../build/task_5/task_5.egg-info/requires.txt
+[1.127s] writing top-level names to ../build/task_5/task_5.egg-info/top_level.txt
+[1.128s] reading manifest file '../build/task_5/task_5.egg-info/SOURCES.txt'
+[1.128s] writing manifest file '../build/task_5/task_5.egg-info/SOURCES.txt'
+[1.128s] running build
+[1.128s] running build_py
+[1.128s] copying task_5/image_publisher.py -> /home/me597/ros2/lab4_ws/41/build/task_5/build/lib/task_5
+[1.129s] copying task_5/object_detector.py -> /home/me597/ros2/lab4_ws/41/build/task_5/build/lib/task_5
+[1.129s] running install
+[1.129s] running install_lib
+[1.129s] creating /home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages/task_5
+[1.129s] copying /home/me597/ros2/lab4_ws/41/build/task_5/build/lib/task_5/image_publisher.py -> /home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages/task_5
+[1.129s] copying /home/me597/ros2/lab4_ws/41/build/task_5/build/lib/task_5/object_detector.py -> /home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages/task_5
+[1.129s] copying /home/me597/ros2/lab4_ws/41/build/task_5/build/lib/task_5/__init__.py -> /home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages/task_5
+[1.130s] byte-compiling /home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages/task_5/image_publisher.py to image_publisher.cpython-310.pyc
+[1.130s] byte-compiling /home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages/task_5/object_detector.py to object_detector.cpython-310.pyc
+[1.131s] byte-compiling /home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages/task_5/__init__.py to __init__.cpython-310.pyc
+[1.131s] running install_data
+[1.131s] copying resource/task_5 -> /home/me597/ros2/lab4_ws/41/install/task_5/share/ament_index/resource_index/packages
+[1.131s] copying package.xml -> /home/me597/ros2/lab4_ws/41/install/task_5/share/task_5
+[1.132s] copying package.xml -> /home/me597/ros2/lab4_ws/41/install/task_5/share/task_5
+[1.132s] copying launch/object_detector_launch.py -> /home/me597/ros2/lab4_ws/41/install/task_5/share/task_5/launch
+[1.132s] running install_egg_info
+[1.133s] Copying ../build/task_5/task_5.egg-info to /home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages/task_5-0.0.0-py3.10.egg-info
+[1.133s] running install_scripts
+[1.148s] Installing image_publisher script to /home/me597/ros2/lab4_ws/41/install/task_5/lib/task_5
+[1.148s] Installing object_detector script to /home/me597/ros2/lab4_ws/41/install/task_5/lib/task_5
+[1.148s] writing list of installed files to '/home/me597/ros2/lab4_ws/41/build/task_5/install.log'
+[1.168s] Invoked command in '/home/me597/ros2/lab4_ws/41/task_5' returned '0': CMAKE_PREFIX_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge:/home/me597/ros2/lab4_ws/41/install/vision_opencv:/home/me597/ros2/lab4_ws/41/install/image_geometry LD_LIBRARY_PATH=/home/me597/ros2/lab4_ws/41/install/cv_bridge/lib:/home/me597/ros2/lab4_ws/41/install/image_geometry/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/me597/ros2/lab4_ws/41/build/task_5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab4_ws/41/install/task_5/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/task_5 build --build-base /home/me597/ros2/lab4_ws/41/build/task_5/build install --record /home/me597/ros2/lab4_ws/41/build/task_5/install.log --install-scripts $base/lib/task_5 --single-version-externally-managed install_data --force

@@ -1,0 +1,1 @@
+/home/me597/ros2/lab4_ws/41/build/cv_bridge/ament_cmake_core/cv_bridgeConfig-version.cmake

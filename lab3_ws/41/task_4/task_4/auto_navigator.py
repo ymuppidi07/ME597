@@ -2,6 +2,7 @@ import sys
 import os
 import numpy as np
 
+from ament_index_python import get_package_share_directory
 import rclpy
 from rclpy.node import Node
 from nav_msgs.msg import Path
@@ -22,12 +23,16 @@ class Map():
 
     def __open_map(self, map_name):
         # Open the YAML file while contains the map name and other configuration parameters
-        f = open(map_name + '.yaml', 'r')
+        package_share_dir = get_package_share_directory('task_4')
+        maps_dir = os.path.join(package_share_dir, 'maps')
+        map_path = os.path.join(maps_dir, map_name)
+        f = open(map_path + '.yaml', 'r')
         map_df = pd.json_normalize(yaml.safe_load(f))
 
         # Open the map image
         map_name = map_df.image[0]
-        im = Image.open(map_name)
+        map_path = os.path.join(maps_dir, map_name)
+        im = Image.open(map_path)
         original_width = im.size[0]
         size = 200, 200
         im.thumbnail(size)
@@ -299,8 +304,8 @@ class Navigation(Node):
         self.new_goal = False
 
         # Set up map and graph for A*
-        self.map_processor = MapProcessor('sync_classroom_map')
-        kr = self.map_processor.rect_kernel(5, 1)
+        self.map_processor = MapProcessor('classroom_map')
+        kr = self.map_processor.rect_kernel(7, 1)
         self.map_processor.inflate_map(kr, True)
         self.map_processor.get_graph_from_map()
 
@@ -364,6 +369,18 @@ class Navigation(Node):
         # Convert grid coordinates to the string format used by the graph
         start_name = f"{start_row},{start_col}"
         goal_name = f"{goal_row},{goal_col}"
+
+        # Find the closest free node if the goal is inside an obstacle
+        if goal_name not in self.map_processor.map_graph.g:
+            min_dist = np.inf
+
+            for name in self.map_processor.map_graph.g:
+                row, col = map(int, name.split(','))
+                dist = np.sqrt((row - goal_row)**2 + (col - goal_col)**2)
+
+                if dist < min_dist:
+                    min_dist = dist
+                    goal_name = name
 
         # Set the start and goal nodes in the graph
         self.map_processor.map_graph.root = start_name
@@ -469,11 +486,11 @@ class Navigation(Node):
         alpha = np.arctan2(np.sin(alpha), np.cos(alpha))
 
         # Proportional controller
-        speed = 1.0 * rho
+        speed = 0.5 * rho
         heading = 1.5 * alpha
 
         # Turn toward the waypoint before moving forward
-        if abs(alpha) > 0.8:
+        if abs(alpha) > 0.5:
             speed = 0.0
 
         # Limit velocities
@@ -506,7 +523,9 @@ class Navigation(Node):
 
             # 1. Create a new path when a goal is received
             if self.new_goal and self.pose_received:
+                self.get_logger().info('Creating new path.')
                 self.path = self.a_star_path_planner(self.ttbot_pose, self.goal_pose)
+                self.get_logger().info('New path created')
                 self.current_idx = 0
                 self.new_goal = False
                 self.path_pub.publish(self.path)
