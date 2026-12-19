@@ -1,0 +1,36 @@
+[0.455s] Invoking command in '/home/me597/ros2/lab5_ws/41/build/sim_utils': PYTHONPATH=/home/me597/ros2/lab5_ws/41/build/sim_utils/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab5_ws/41/install/sim_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/me597/ros2/lab5_ws/41/build/sim_utils/build
+[0.619s] running develop
+[0.720s] Removing /home/me597/ros2/lab5_ws/41/install/sim_utils/lib/python3.10/site-packages/sim-utils.egg-link (link to .)
+[0.736s] Invoked command in '/home/me597/ros2/lab5_ws/41/build/sim_utils' returned '0': PYTHONPATH=/home/me597/ros2/lab5_ws/41/build/sim_utils/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab5_ws/41/install/sim_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/me597/ros2/lab5_ws/41/build/sim_utils/build
+[0.738s] Invoking command in '/home/me597/ros2/lab5_ws/41/sim_utils': PYTHONPATH=/home/me597/ros2/lab5_ws/41/build/sim_utils/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab5_ws/41/install/sim_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/sim_utils build --build-base /home/me597/ros2/lab5_ws/41/build/sim_utils/build install --record /home/me597/ros2/lab5_ws/41/build/sim_utils/install.log --install-scripts $base/lib/sim_utils --single-version-externally-managed install_data --force
+[0.895s] running egg_info
+[0.895s] writing ../build/sim_utils/sim_utils.egg-info/PKG-INFO
+[0.896s] writing dependency_links to ../build/sim_utils/sim_utils.egg-info/dependency_links.txt
+[0.896s] writing entry points to ../build/sim_utils/sim_utils.egg-info/entry_points.txt
+[0.896s] writing requirements to ../build/sim_utils/sim_utils.egg-info/requires.txt
+[0.896s] writing top-level names to ../build/sim_utils/sim_utils.egg-info/top_level.txt
+[0.898s] reading manifest file '../build/sim_utils/sim_utils.egg-info/SOURCES.txt'
+[0.899s] writing manifest file '../build/sim_utils/sim_utils.egg-info/SOURCES.txt'
+[0.899s] running build
+[0.899s] running build_py
+[0.899s] creating /home/me597/ros2/lab5_ws/41/build/sim_utils/build
+[0.899s] creating /home/me597/ros2/lab5_ws/41/build/sim_utils/build/lib
+[0.899s] creating /home/me597/ros2/lab5_ws/41/build/sim_utils/build/lib/sim_utils
+[0.899s] copying sim_utils/red_ball_control.py -> /home/me597/ros2/lab5_ws/41/build/sim_utils/build/lib/sim_utils
+[0.900s] copying sim_utils/__init__.py -> /home/me597/ros2/lab5_ws/41/build/sim_utils/build/lib/sim_utils
+[0.900s] running install
+[0.900s] running install_lib
+[0.900s] creating /home/me597/ros2/lab5_ws/41/install/sim_utils/lib/python3.10/site-packages/sim_utils
+[0.901s] copying /home/me597/ros2/lab5_ws/41/build/sim_utils/build/lib/sim_utils/red_ball_control.py -> /home/me597/ros2/lab5_ws/41/install/sim_utils/lib/python3.10/site-packages/sim_utils
+[0.901s] copying /home/me597/ros2/lab5_ws/41/build/sim_utils/build/lib/sim_utils/__init__.py -> /home/me597/ros2/lab5_ws/41/install/sim_utils/lib/python3.10/site-packages/sim_utils
+[0.901s] byte-compiling /home/me597/ros2/lab5_ws/41/install/sim_utils/lib/python3.10/site-packages/sim_utils/red_ball_control.py to red_ball_control.cpython-310.pyc
+[0.902s] byte-compiling /home/me597/ros2/lab5_ws/41/install/sim_utils/lib/python3.10/site-packages/sim_utils/__init__.py to __init__.cpython-310.pyc
+[0.902s] running install_data
+[0.902s] copying resource/sim_utils -> /home/me597/ros2/lab5_ws/41/install/sim_utils/share/ament_index/resource_index/packages
+[0.902s] copying package.xml -> /home/me597/ros2/lab5_ws/41/install/sim_utils/share/sim_utils
+[0.902s] running install_egg_info
+[0.904s] Copying ../build/sim_utils/sim_utils.egg-info to /home/me597/ros2/lab5_ws/41/install/sim_utils/lib/python3.10/site-packages/sim_utils-0.0.0-py3.10.egg-info
+[0.904s] running install_scripts
+[0.918s] Installing red_ball_controller script to /home/me597/ros2/lab5_ws/41/install/sim_utils/lib/sim_utils
+[0.919s] writing list of installed files to '/home/me597/ros2/lab5_ws/41/build/sim_utils/install.log'
+[0.935s] Invoked command in '/home/me597/ros2/lab5_ws/41/sim_utils' returned '0': PYTHONPATH=/home/me597/ros2/lab5_ws/41/build/sim_utils/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/me597/ros2/lab5_ws/41/install/sim_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/sim_utils build --build-base /home/me597/ros2/lab5_ws/41/build/sim_utils/build install --record /home/me597/ros2/lab5_ws/41/build/sim_utils/install.log --install-scripts $base/lib/sim_utils --single-version-externally-managed install_data --force

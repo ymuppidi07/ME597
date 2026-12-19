@@ -1,0 +1,6 @@
+Invoking command in '/home/me597/ros2/lab5_ws/41/build/turtlebot3_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/me597/ros2/lab5_ws/41/turtlebot3_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/me597/ros2/lab5_ws/41/install/turtlebot3_gazebo
+Invoked command in '/home/me597/ros2/lab5_ws/41/build/turtlebot3_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/me597/ros2/lab5_ws/41/turtlebot3_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/me597/ros2/lab5_ws/41/install/turtlebot3_gazebo
+Invoking command in '/home/me597/ros2/lab5_ws/41/build/turtlebot3_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/me597/ros2/lab5_ws/41/build/turtlebot3_gazebo -- -j8 -l8
+Invoked command in '/home/me597/ros2/lab5_ws/41/build/turtlebot3_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/me597/ros2/lab5_ws/41/build/turtlebot3_gazebo -- -j8 -l8
+Invoking command in '/home/me597/ros2/lab5_ws/41/build/turtlebot3_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/me597/ros2/lab5_ws/41/build/turtlebot3_gazebo
+Invoked command in '/home/me597/ros2/lab5_ws/41/build/turtlebot3_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/me597/ros2/lab5_ws/41/build/turtlebot3_gazebo
